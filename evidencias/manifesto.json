@@ -1,0 +1,122 @@
+[
+  {
+    "origem": "deliveries/amp-agro-target-metadata-incremental-20261205/RECIBO.md",
+    "sha256": "bd71608e5024eaf17f42f5e79cb1d720beb45a90d887adbcde93c95c69f0ff0b",
+    "bytes": 7263
+  },
+  {
+    "origem": "deliveries/amp-agro-dramp-parcial-pg-20261206/RECIBO.md",
+    "sha256": "1c387a5fab9193eb44751f032d43ce7b95e3d787bec3fd0842cd7801d0ae1229",
+    "bytes": 9144
+  },
+  {
+    "origem": "deliveries/amp-agro-contexto-480-20261206/RECIBO.md",
+    "sha256": "2419edeea8ab151eb4057d0676a57a63a4704b9d388cfd91cfd2a233c40a469c",
+    "bytes": 4016
+  },
+  {
+    "origem": "deliveries/amp-agro-ccarm-pg-colecoes-20261208/RECIBO.md",
+    "sha256": "134fa34405b72324f1cb96cd794b80532c33e12900d777d4143743087d6941ce",
+    "bytes": 5011
+  },
+  {
+    "origem": "deliveries/amp-agro-oito-colecoes-20261208/RECIBO.md",
+    "sha256": "40b77c232d8bde2ac85e275703a3609723abbd883d4fdb1aa470dafa2956a1d0",
+    "bytes": 4939
+  },
+  {
+    "origem": "deliveries/amp-agro-atcc-baa-pg-20261209/RECIBO.md",
+    "sha256": "d753a70218498bfefc9fb725bc71aa9d2eedffb120d1052d26b59f122c22a192",
+    "bytes": 1199
+  },
+  {
+    "origem": "deliveries/amp-agro-infraespecificos-pg-20261209/RECIBO.md",
+    "sha256": "49a52d3019c575c2613dcccf11e3a89e1c7bd1cdec535034f37b6f3402a35ffe",
+    "bytes": 2787
+  },
+  {
+    "origem": "deliveries/amp-agro-sufixos-pg-20261209/RECIBO.md",
+    "sha256": "9540b4e2976a648fda60326868bfa9e4bb5d4a8b1bc4b826ffbb7f305a2cc80b",
+    "bytes": 1278
+  },
+  {
+    "origem": "deliveries/amp-agro-vinculos-pg-20261210/RECIBO.md",
+    "sha256": "50e9db41fc91dc54b521c027e66f3f51c6de1028ca9dc8df2876c6a6ea40483a",
+    "bytes": 2088
+  },
+  {
+    "origem": "deliveries/amp-agro-vinculos-dramp-clone-20261210/RECIBO.md",
+    "sha256": "549aa3247d606c2c73674d9e58e07bac8d06ff12f4b47d5ab4e29a93b26a8cd3",
+    "bytes": 2114
+  },
+  {
+    "origem": "deliveries/amp-agro-alvos-clone-20261210/RECIBO.md",
+    "sha256": "6fb9d4e2f16389a571b59cb28e60ed84af9eae31e70e6da8ea005fc32222be3a",
+    "bytes": 1673
+  },
+  {
+    "origem": "deliveries/amp-agro-restantes-clone-20261210/RECIBO.md",
+    "sha256": "b7ca23168a12362f610006a1747d1b6912060b10d8890532c561727a7a77f465",
+    "bytes": 2098
+  },
+  {
+    "origem": "deliveries/amp-agro-consolidacao-reconstrucao-20261210/RECIBO.md",
+    "sha256": "b9b143edf7f2a40a6c6a660aaf2518e08251f59f28ada5280b594adf0799b381",
+    "bytes": 3132
+  },
+  {
+    "origem": "deliveries/amp-agro-consolidacao-reconstrucao-20261210/resultados/classificacao.md",
+    "sha256": "bb748d20fb2dc0f7d109c87eb122080060dd8f4407209941c813f3b0612e1e8f",
+    "bytes": 796
+  },
+  {
+    "origem": "deliveries/amp-agro-lacunas-20261210/RECIBO.md",
+    "sha256": "a3e5262011a22ffd6b3c2b42f2f89506ddd19cc3a8068a909f3d2a1f02ca9407",
+    "bytes": 4097
+  },
+  {
+    "origem": "deliveries/amp-agro-lacunas-20261210/paridade-aprovada.json",
+    "sha256": "dc032dece9308d7602a46eea1876ce7d985b985b373e8d7bec6e71133c58bcbb",
+    "bytes": 4198
+  },
+  {
+    "origem": "deliveries/amp-agro-lacunas-20261210/decisoes/manifesto.json",
+    "sha256": "556d0e5e96d0d264cc05d175fcd07a1d7c8cf280fc66370d7b8a6f7997d48ce4",
+    "bytes": 11426
+  },
+  {
+    "origem": "docs/adr/0004-reconstrucao-por-representacao-fisica-dramp.md",
+    "sha256": "a69c6df13556c8ac33040fda87199136ba57253ac94072850bb3ae41fc063d18",
+    "bytes": 3340
+  },
+  {
+    "origem": "deliveries/amp-agro-restantes-clone-20261210/AMP-Agro_checkpoints_integral.json",
+    "sha256": "6d40f8b8b11a06d6883a6954abbc068cac8496ec84e03b2109a24e5f3a73b9c3",
+    "bytes": 51991
+  },
+  {
+    "origem": "deliveries/amp-agro-vinculos-atomicos-20261209/RECIBO.md",
+    "sha256": "648d0a9709c86f853bcbe9755af4803fdb76dea766be3793c817fa5fccf1dd44",
+    "bytes": 6336
+  },
+  {
+    "origem": "deliveries/amp-agro-vinculos-multi-20261210/RECIBO.md",
+    "sha256": "835e11b0794ec45442f3d83d7550f2508ba28ad80d1a0dee3b2de8fb8f24dba3",
+    "bytes": 2715
+  },
+  {
+    "origem": "deliveries/amp-agro-alvos-correcao-20261210/RECIBO.md",
+    "sha256": "89af7d79595d7e8c7a5948ee2368b271b2d32383f38913530d3783a0d4fbad1b",
+    "bytes": 1468
+  },
+  {
+    "origem": "deliveries/amp-agro-vinculos-restantes-20261210/RECIBO.md",
+    "sha256": "4ab75b4c8a0df99ec0edf8798de37f5f8d774de89813c375779b378defe5d58b",
+    "bytes": 1638
+  },
+  {
+    "origem": "deliveries/amp-agro-vinculos-atomicos-20261209/DEFEITO-nmol.md",
+    "sha256": "55e92247fa9d240daac903f1115d5d670720b3386fc05868c52e5d158be45add",
+    "bytes": 657
+  }
+]

@@ -1,0 +1,244 @@
+{
+ "formato": 1,
+ "arquivos": {
+  "entradas.jsonl.gz": "d0f47f57d9ca063e22dd10d068617223ce0744f20d664bc91a4a773aea7e8e4b",
+  "quantitativos.txt.gz": "967302b8fc2c55d65978f3cd2a56ade5640c65fced44c1e3635082c33e58891d",
+  "protegidas.jsonl": "cd6bd6afa9fc02770d9954fbebb8548ee277ab73936c9178ee1d7c17b1537aa3"
+ },
+ "origem": {
+  "composicao": "integrada_restantes_20261210",
+  "banco": "clone amp_agro_intervalos_teste",
+  "exportador": "exportar_decisoes.sql",
+  "exportador_sha256": "21b101c1dd9bdd5edefa8e102d1efaa6bdd38b209785734e8b36dd5eae4d9f29"
+ },
+ "regras_computacionais": [
+  {
+   "classe": "regra_computacional",
+   "regra": "locadores_v2, qual_reportado",
+   "codigo": "sucessor.py",
+   "codigo_sha256": "1f5b9f374bb4d17814a1f09a3335586774c826862f390974883b1d4888c04d12"
+  },
+  {
+   "classe": "regra_computacional",
+   "regra": "intervalos_eq (a seleção das entradas é artefato derivado)",
+   "codigo": "sucessor.py",
+   "codigo_sha256": "1f5b9f374bb4d17814a1f09a3335586774c826862f390974883b1d4888c04d12"
+  },
+  {
+   "classe": "regra_computacional",
+   "regra": "portao_de_retencao",
+   "codigo": "decisoes.sql",
+   "codigo_sha256": "352f767ca14369f5c1c8bcfc15b09b80ba8000f4b244532d478da05d60abbf9d"
+  }
+ ],
+ "artefatos_derivados": [
+  {
+   "classe": "artefato_derivado_aprovado",
+   "versao": "alvos-cand-20261210",
+   "entradas_efetivas": 150,
+   "autoridade": "deliveries/amp-agro-alvos-clone-20261210/RECIBO.md",
+   "autoridade_sha256": "6fb9d4e2f16389a571b59cb28e60ed84af9eae31e70e6da8ea005fc32222be3a"
+  },
+  {
+   "classe": "artefato_derivado_aprovado",
+   "versao": "atcc-baa-cand-20261208",
+   "entradas_efetivas": 21,
+   "autoridade": "deliveries/amp-agro-atcc-baa-pg-20261209/RECIBO.md",
+   "autoridade_sha256": "d753a70218498bfefc9fb725bc71aa9d2eedffb120d1052d26b59f122c22a192"
+  },
+  {
+   "classe": "artefato_derivado_aprovado",
+   "versao": "camp-plant-intervalos-20261205",
+   "entradas_efetivas": 64,
+   "autoridade": "tmp/amp-agro-camp-plant-intervalos-20261205/RECIBO.md",
+   "autoridade_sha256": "d344575a3318f96b92a61ed1786016bcf50d4a3f341dc0919909ffcd670af53b"
+  },
+  {
+   "classe": "artefato_derivado_aprovado",
+   "versao": "ccarm-cand-20261208",
+   "entradas_efetivas": 118,
+   "autoridade": "deliveries/amp-agro-ccarm-pg-colecoes-20261208/RECIBO.md",
+   "autoridade_sha256": "134fa34405b72324f1cb96cd794b80532c33e12900d777d4143743087d6941ce"
+  },
+  {
+   "classe": "artefato_derivado_aprovado",
+   "versao": "colecoes-contexto-cand-20261208",
+   "entradas_efetivas": 105,
+   "autoridade": "deliveries/amp-agro-oito-colecoes-20261208/RECIBO.md",
+   "autoridade_sha256": "40b77c232d8bde2ac85e275703a3609723abbd883d4fdb1aa470dafa2956a1d0"
+  },
+  {
+   "classe": "artefato_derivado_aprovado",
+   "versao": "contexto-480-cand-20261206",
+   "entradas_efetivas": 132,
+   "autoridade": "deliveries/amp-agro-contexto-480-20261206/RECIBO.md",
+   "autoridade_sha256": "2419edeea8ab151eb4057d0676a57a63a4704b9d388cfd91cfd2a233c40a469c"
+  },
+  {
+   "classe": "artefato_derivado_aprovado",
+   "versao": "dbamp3-incrementos-cand-20261205",
+   "entradas_efetivas": 287,
+   "autoridade": "tmp/amp-agro-residuais-pg-20261205/RECIBO.md",
+   "autoridade_sha256": "eee7426a4700b0385a282211b78e57036aaa9a6e8aca31cc7b7d584e4f15f01a"
+  },
+  {
+   "classe": "artefato_derivado_aprovado",
+   "versao": "dramp-intervalos-cand-20261205",
+   "entradas_efetivas": 812,
+   "autoridade": "tmp/amp-agro-dramp-incremental-20261205/RECIBO.md",
+   "autoridade_sha256": "9de12a98a9b09fce3ca6ac778154786d9556b6ae261730ec045e6c5d02372578"
+  },
+  {
+   "classe": "artefato_derivado_aprovado",
+   "versao": "dramp-parcial-cand-20261206",
+   "entradas_efetivas": 1,
+   "autoridade": "deliveries/amp-agro-dramp-parcial-pg-20261206/RECIBO.md",
+   "autoridade_sha256": "1c387a5fab9193eb44751f032d43ce7b95e3d787bec3fd0842cd7801d0ae1229"
+  },
+  {
+   "classe": "artefato_derivado_aprovado",
+   "versao": "dramp-repr-cand-20261210",
+   "entradas_efetivas": 676,
+   "autoridade": "deliveries/amp-agro-vinculos-dramp-clone-20261210/RECIBO.md",
+   "autoridade_sha256": "549aa3247d606c2c73674d9e58e07bac8d06ff12f4b47d5ab4e29a93b26a8cd3"
+  },
+  {
+   "classe": "artefato_derivado_aprovado",
+   "versao": "identificadores-cand-20261205",
+   "entradas_efetivas": 10081,
+   "autoridade": "deliveries/amp-agro-target-metadata-incremental-20261205/RECIBO.md",
+   "autoridade_sha256": "bd71608e5024eaf17f42f5e79cb1d720beb45a90d887adbcde93c95c69f0ff0b"
+  },
+  {
+   "classe": "artefato_derivado_aprovado",
+   "versao": "infraespecificos-cand-20261209",
+   "entradas_efetivas": 70,
+   "autoridade": "deliveries/amp-agro-infraespecificos-pg-20261209/RECIBO.md",
+   "autoridade_sha256": "49a52d3019c575c2613dcccf11e3a89e1c7bd1cdec535034f37b6f3402a35ffe"
+  },
+  {
+   "classe": "artefato_derivado_aprovado",
+   "versao": "pareamento-cand-20261206",
+   "entradas_efetivas": 1,
+   "autoridade": "deliveries/amp-agro-pareamento-pg-20261206/RECIBO.md",
+   "autoridade_sha256": "5ecbad1561ded60af502b649ca3e84c15cdd4f2e6222ea037aa9018bba8318dc"
+  },
+  {
+   "classe": "artefato_derivado_aprovado",
+   "versao": "restantes-cand-20261210",
+   "entradas_efetivas": 533,
+   "autoridade": "deliveries/amp-agro-restantes-clone-20261210/RECIBO.md",
+   "autoridade_sha256": "b7ca23168a12362f610006a1747d1b6912060b10d8890532c561727a7a77f465"
+  },
+  {
+   "classe": "artefato_derivado_aprovado",
+   "versao": "sufixos-cand-20261209",
+   "entradas_efetivas": 2229,
+   "autoridade": "deliveries/amp-agro-sufixos-pg-20261209/RECIBO.md",
+   "autoridade_sha256": "9540b4e2976a648fda60326868bfa9e4bb5d4a8b1bc4b826ffbb7f305a2cc80b"
+  },
+  {
+   "classe": "artefato_derivado_aprovado",
+   "versao": "vinculos-cand-20261210",
+   "entradas_efetivas": 473,
+   "autoridade": "deliveries/amp-agro-vinculos-pg-20261210/RECIBO.md",
+   "autoridade_sha256": "50e9db41fc91dc54b521c027e66f3f51c6de1028ca9dc8df2876c6a6ea40483a"
+  }
+ ],
+ "decisoes_humanas": [
+  {
+   "classe": "decisao_humana",
+   "tipo": "alvo",
+   "payload": "deliveries/amp-agro-alvos-clone-20261210/mudancas.csv",
+   "payload_sha256": "7de5bb5355a91b8e576189c57a1ddbf8ee9007af1f1a5b8f0160ac9a1f317773",
+   "ocorrencias": [
+    "parsed_expression:0fd8eb3de708f2481e7c0688bf1a088db5475cd536af1e61333eb6edb3a3b507",
+    "parsed_expression:16e1005d8c0667e731dcd30c704f9b17daca2611ce98a47a3e23488e55ce2d85",
+    "parsed_expression:2a10a2221ca345d7b1876b48d7190da9e60f39a6ed6f9e938660115a8b313051",
+    "parsed_expression:4b60c19dd26b4da385b12f679510241e4906ebe482a82b2bbf2bc6a55d9bc5bf",
+    "parsed_expression:5407540d350cf69936c0a59f1f95a1c414ca5bbc9214d11d31a950ec7add5d8a",
+    "parsed_expression:5dbdce199a11b8702fe7e5836f2b8ea98099509582531bdb4894e91cc700885d",
+    "parsed_expression:c47f8535f37854d41b7bcb60238d11fcd6f8dfad08655ed9207795cfdf9e59ea",
+    "parsed_expression:c55e5b100e573576e7c526e62bc53a668e977de109cc5c1f8f8d8d942147a20b",
+    "parsed_expression:e4599169d3c4b9ffccf5b5c372d3f2b013a79b255a35f20b13b1611d6bb44133"
+   ],
+   "autoridade": "deliveries/amp-agro-alvos-clone-20261210/RECIBO.md",
+   "autoridade_sha256": "6fb9d4e2f16389a571b59cb28e60ed84af9eae31e70e6da8ea005fc32222be3a"
+  },
+  {
+   "classe": "decisao_humana",
+   "tipo": "cr17",
+   "payload": "deliveries/amp-agro-alvos-clone-20261210/mudancas.csv",
+   "payload_sha256": "7de5bb5355a91b8e576189c57a1ddbf8ee9007af1f1a5b8f0160ac9a1f317773",
+   "ocorrencias": [
+    "parsed_expression:06b35bdab1bdb9fdfd256393ac61f4caae775f51e47fc7e07af778f6ddda9101"
+   ],
+   "autoridade": "deliveries/amp-agro-alvos-clone-20261210/RECIBO.md",
+   "autoridade_sha256": "6fb9d4e2f16389a571b59cb28e60ed84af9eae31e70e6da8ea005fc32222be3a"
+  },
+  {
+   "classe": "decisao_humana",
+   "tipo": "composto",
+   "payload": "deliveries/amp-agro-restantes-clone-20261210/mudancas.csv",
+   "payload_sha256": "dd25960696fc3cc29ebc62d8f28566a72f9983fb4474b006728041448bc892d7",
+   "ocorrencias": [
+    "parsed_expression:0031fa8ec6d529824fe42db389174bb0d497c666ae2d995feca6447ae68b30bf",
+    "parsed_expression:1ad31ca3d8f76bb78cfe1f0942d34e0a00b7c175fa55a6ed852828f5ee471135",
+    "parsed_expression:1cb0811d117864ca97b68ba612dbc6824d0de552ce343d95d49892a8801dd58f",
+    "parsed_expression:25b5688c21cd4023a4c08289749b6da16ade4692e12a473fcaff9f72f57c7804",
+    "parsed_expression:366d36343051c8fa6c210d168da769ca1880aa59806ec568e169391de28d7d30",
+    "parsed_expression:631930d02bc4c183dd29914a0070ae8c842f2aa8ab1b4985cf0cc7aa33f86737",
+    "parsed_expression:6432b27b6ee820c6daebc823313703393ff9127f03d9c26cbfa214bbf19d9f38",
+    "parsed_expression:6ca5acc90c85a2e4711f244c08c10b26493823b8e05fe8b041ec82371828cac0",
+    "parsed_expression:862c1aa6446a12b949c69b6258a027f7132da7ead797d251417ab475512487f9",
+    "parsed_expression:8f74cdace739ced4f7968e00bd84e2b5c6bc97cb24fc9fc7f9d1e55261c03a6e",
+    "parsed_expression:948efdc0bb9e2091f564aba9f975c9aeb09a77742a813542e004897dbde83501",
+    "parsed_expression:a0633bcda909aef48a16a7115d4843d622fa7a53c1c25b417f6136e7ae8b08d3",
+    "parsed_expression:a7501c57f9c48c4d5afc97453618491988404fe98240f22ac1a8ca7b0d296689",
+    "parsed_expression:b4759215d9c790226d19b7e3f3ea4fecc3b5643316c4d6ba4f46a4725c5cfa20",
+    "parsed_expression:bf06de63cc92bda2a397ba7ca065b94317ce30470db1492f2d9200afe4661ae6",
+    "parsed_expression:dc528f44ed7b6d34e3cad4772dfba78b4575803b2e77bc974009240219afe4b9",
+    "parsed_expression:e7578fd16f91d1a035a7b410e27c5172d8b48e850099edd4fa96295e1eb48f94"
+   ],
+   "autoridade": "deliveries/amp-agro-restantes-clone-20261210/RECIBO.md",
+   "autoridade_sha256": "b7ca23168a12362f610006a1747d1b6912060b10d8890532c561727a7a77f465"
+  },
+  {
+   "classe": "decisao_humana",
+   "tipo": "analogo",
+   "payload": "deliveries/amp-agro-restantes-clone-20261210/mudancas.csv",
+   "payload_sha256": "dd25960696fc3cc29ebc62d8f28566a72f9983fb4474b006728041448bc892d7",
+   "ocorrencias": [
+    "parsed_expression:055fb92aeedb26e93856c1f46b423a757eb9b9df28a3a9d8954d85b4b32c3c52",
+    "parsed_expression:7c5fa6ca3564a6cec514ead227d0ef4c00a8d86f5f5a40777cd1210228530397"
+   ],
+   "autoridade": "deliveries/amp-agro-restantes-clone-20261210/RECIBO.md",
+   "autoridade_sha256": "b7ca23168a12362f610006a1747d1b6912060b10d8890532c561727a7a77f465"
+  },
+  {
+   "classe": "decisao_humana",
+   "tipo": "adr_0004_representacao_dramp",
+   "autoridade": "docs/adr/0004-reconstrucao-por-representacao-fisica-dramp.md",
+   "autoridade_sha256": "a69c6df13556c8ac33040fda87199136ba57253ac94072850bb3ae41fc063d18"
+  }
+ ],
+ "classificacao_por_alteracao": "ocorrencia_id listada em decisoes_humanas é decisão humana; as demais são artefato derivado da versão `versao_aprovada` da entrada",
+ "curadoria": {
+  "origem": "deliveries/amp-agro-curadoria-rollback-20261206/carga-eventos.csv",
+  "origem_sha256": "e07fa9e55566dbaa278363cc9ed9c7404e646ed655c77aa29349d351225f9f30",
+  "eventos_candidatos": 627,
+  "aplicados": 0,
+  "eventos_historicos_preservados": 238,
+  "entradas_protegidas": 311,
+  "ancoras_mic": 303,
+  "leituras_pepdb": 223
+ },
+ "precondicoes": [
+  "clean_id e raw_hash da linha física iguais aos aprovados",
+  "registro atômico aponta para o sha256 do arquivo e o ID nativo desta carga",
+  "campo da ocorrência existe no literal físico (chave estrangeira)",
+  "quantitativo fora de quantitativos.txt.gz fica pendente/RETIDO_SEM_APROVACAO",
+  "âncoras MIC e leituras PepDB protegidas com o conteúdo adjudicado, senão a transação aborta",
+  "vínculos ADR 0004 só para as ocorrências listadas, equivalência pendente"
+ ]
+}

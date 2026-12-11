@@ -1,0 +1,187 @@
+{
+ "total": {
+  "entradas": 392,
+  "identicas": 392,
+  "quantitativos_iguais": 392
+ },
+ "quantitativos": {
+  "quant_referencia": 1993,
+  "quant_reproduzidos": 1993,
+  "quant_sem_aprovacao": 0
+ },
+ "estratos": {
+  "camp|camp-plant-intervalos-20261205": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "camp|postgresql-fontes-pop-20261126": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "camp|qual-reportado-20261126": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dbaasp|postgresql-fontes-pop-20261126": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dbamp3|alvos-cand-20261210": {
+   "entradas": 14,
+   "identicas": 14,
+   "quantitativos_iguais": 14
+  },
+  "dbamp3|atcc-baa-cand-20261208": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dbamp3|ccarm-cand-20261208": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dbamp3|colecoes-contexto-cand-20261208": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dbamp3|contexto-480-cand-20261206": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dbamp3|dbamp3-incrementos-cand-20261205": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dbamp3|dbamp3-locadores-20261126": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dbamp3|dbamp3-populacao-20261126": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dbamp3|identificadores-cand-20261205": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dbamp3|infraespecificos-cand-20261209": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dbamp3|pareamento-cand-20261206": {
+   "entradas": 1,
+   "identicas": 1,
+   "quantitativos_iguais": 1
+  },
+  "dbamp3|qual-reportado-20261126": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dbamp3|restantes-cand-20261210": {
+   "entradas": 5,
+   "identicas": 5,
+   "quantitativos_iguais": 5
+  },
+  "dbamp3|sufixos-cand-20261209": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dbamp3|vinculos-cand-20261210": {
+   "entradas": 42,
+   "identicas": 42,
+   "quantitativos_iguais": 42
+  },
+  "dramp|alvos-cand-20261210": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dramp|colecoes-contexto-cand-20261208": {
+   "entradas": 5,
+   "identicas": 5,
+   "quantitativos_iguais": 5
+  },
+  "dramp|contexto-480-cand-20261206": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dramp|dramp-intervalos-cand-20261205": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dramp|dramp-parcial-cand-20261206": {
+   "entradas": 1,
+   "identicas": 1,
+   "quantitativos_iguais": 1
+  },
+  "dramp|dramp-repr-cand-20261210": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dramp|identificadores-cand-20261205": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dramp|postgresql-fontes-pop-20261126": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dramp|qual-reportado-20261126": {
+   "entradas": 9,
+   "identicas": 9,
+   "quantitativos_iguais": 9
+  },
+  "dramp|restantes-cand-20261210": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "dramp|sufixos-cand-20261209": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "pepdb|postgresql-fontes-pop-20261126": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "peplab|postgresql-fontes-pop-20261126": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  },
+  "plantpepdb|camp-plant-intervalos-20261205": {
+   "entradas": 3,
+   "identicas": 3,
+   "quantitativos_iguais": 3
+  },
+  "plantpepdb|postgresql-fontes-pop-20261126": {
+   "entradas": 12,
+   "identicas": 12,
+   "quantitativos_iguais": 12
+  }
+ },
+ "exemplos": {},
+ "divergencias_quantitativas": {},
+ "quantitativos_nao_emitidos_por_camada": {}
+}

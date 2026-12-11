@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AMP-Agro V2 · Registro metodológico até 10/12/2026</title>
+<style>
+:root{color-scheme:light}body{font:1rem/1.65 system-ui,sans-serif;color:#23392f;background:#f6f7f3;margin:0}main{max-width:1050px;margin:auto;padding:2rem 1.3rem 4rem}h1{line-height:1.2}h2{margin-top:2.5rem;line-height:1.35}h3{margin-top:1.8rem}a{color:#18543b;overflow-wrap:anywhere}section{background:white;padding:1.5rem;margin:1.3rem 0;border:1px solid #dfe6de;border-radius:.65rem}table{width:100%;border-collapse:collapse;margin:1rem 0}th,td{text-align:left;border-bottom:1px solid #dfe6de;padding:.65rem;vertical-align:top}th{background:#eaf1e8}.table{overflow-x:auto}pre{background:#edf2eb;padding:1rem;overflow:auto;font-size:.88rem}code{overflow-wrap:anywhere}details{border-top:1px solid #dfe6de;padding:.8rem 0}summary{cursor:pointer}details pre{white-space:pre-wrap;overflow-wrap:anywhere}.notice{border-left:4px solid #bc7134;padding:.7rem 1rem;background:#fff3e7}.muted{color:#536957}nav ul{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding-left:1.2rem}@media print{body{background:white}main{max-width:none}section{break-inside:avoid}nav{display:none}details pre{font-size:.8rem}a{color:inherit}}
+</style></head><body><main>
+<a href="index.html#project">Voltar ao Caderno de Auditoria</a>
+<h1>Registro metodológico de curadoria e reconstrução experimental</h1>
+<p>Atualização documental de 11/12/2026, com o estado científico de 10/12/2026 · capítulo do Caderno AMP-Agro V2 existente.</p>
+<p>Este registro descreve o procedimento de investigação, teste, reconstrução e conferência para execução por uma pesquisadora em ambiente próprio. Os resultados apresentados provêm dos recibos indicados. Datas, responsáveis e aprovações mantêm a autoridade registrada nos documentos de origem. A redação procedural permite repetir as operações em terminal e revisar suas evidências.</p>
+<p class="notice">A composição candidata vigente documentada é <code>integrada_restantes_20261210</code>, persistida no clone dedicado. A incorporação oficial permanece pendente de autorização e das verificações indicadas abaixo.</p>
+<nav aria-label="Índice do registro"><ul><li><a href="#decisoes-semana">Decisões da semana</a></li><li><a href="#estado">Estado e denominadores</a></li><li><a href="#cronologia">Decisões e implementações</a></li><li><a href="#representacoes">Representações DRAMP</a></li><li><a href="#reproducao">Procedimento reproduzível</a></li><li><a href="#testes">Testes e limitações</a></li><li><a href="#pendencias">Pendências</a></li><li><a href="#arquivo">Registros anteriores</a></li></ul></nav>
+<section id="decisoes-semana"><h2>Decisões curatoriais da semana · 07 a 11/12/2026</h2><p>Levantamento feito em 11/12 a partir dos recibos. Em 07/12 houve apenas um ponto de controle, sem mudança de estado, e não há recibo novo datado de 11/12. Tudo abaixo vale para a composição candidata no clone dedicado ou para arquivos offline, sem incorporação oficial.</p><h3>1. Decisões humanas registradas</h3><div class="table"><table><thead><tr><th>Data e registro</th><th>Decisão</th><th>Efeito</th><th>Evidência</th></tr></thead><tbody><tr><td>10/12 · concordância estrita</td><td>O literal <code>=&gt;</code> não é normalizado.</td><td>Casos divergentes ficam incompletos, com o literal e as duas leituras do operador.</td><td><a href="evidencias/deliveries/amp-agro-vinculos-atomicos-20261209/RECIBO.md">Recibo</a></td></tr><tr><td>10/12 · ADR 0004 · AUD-20261210-02</td><td>No DRAMP, reconstruir um registro por representação física, com equivalência pendente.</td><td>4.448 representações em 889 grupos na primeira carga; não contam como ensaios independentes.</td><td><a href="evidencias/docs/adr/0004-reconstrucao-por-representacao-fisica-dramp.md">ADR</a> · <a href="evidencias/deliveries/amp-agro-vinculos-dramp-clone-20261210/RECIBO.md">Recibo</a></td></tr><tr><td>10/12 · AUD-20261210-04</td><td>Corrigir 9 alvos persistidos.</td><td>Alvos corrigidos na composição <code>integrada_alvos_20261210</code>.</td><td><a href="evidencias/deliveries/amp-agro-alvos-clone-20261210/RECIBO.md">Recibo</a> · <a href="evidencias/deliveries/amp-agro-alvos-correcao-20261210/RECIBO.md">Proposta</a></td></tr><tr><td>10/12 · AUD-20261210-04</td><td>CR17: a célula atribui a medida a dois análogos (6 L e 7 D).</td><td><code>incompleto / IDENTIDADE_QUIMICA_NAO_DESAMBIGUADA</code>; alvo não reescrito.</td><td><a href="evidencias/deliveries/amp-agro-alvos-clone-20261210/RECIBO.md">Recibo</a></td></tr><tr><td>10/12 · AUD-20261210-05</td><td>CR86 e Ab11 pertencem ao mesmo bloco de análogos do CR17.</td><td>Ambos incompletos pelo mesmo critério.</td><td><a href="evidencias/deliveries/amp-agro-restantes-clone-20261210/RECIBO.md">Recibo</a> · <a href="evidencias/deliveries/amp-agro-vinculos-restantes-20261210/RECIBO.md">Análise</a></td></tr><tr><td>10/12 · AUD-20261210-05</td><td>17 alvos compostos sem associação individual não são separados.</td><td>Incompletos, com o literal preservado.</td><td><a href="evidencias/deliveries/amp-agro-restantes-clone-20261210/RECIBO.md">Recibo</a> · <a href="evidencias/deliveries/amp-agro-vinculos-restantes-20261210/RECIBO.md">Análise</a></td></tr></tbody></table></div><p>A classificação como decisão humana dos alvos, do CR17, dos compostos, dos análogos e do ADR 0004 segue o <a href="evidencias/deliveries/amp-agro-lacunas-20261210/decisoes/manifesto.json">manifesto de decisões</a>.</p><h3>2. Disposições aplicadas por regra</h3><div class="table"><table><thead><tr><th>Data e registro</th><th>Critério</th><th>Efeito</th><th>Evidência</th></tr></thead><tbody><tr><td>08/12 · AUD-20261208-01</td><td>Identificador de coleção CCARM demonstrado pela estrutura do alvo.</td><td>877 ocorrências passam a contexto do alvo (138 painéis).</td><td><a href="evidencias/deliveries/amp-agro-ccarm-pg-colecoes-20261208/RECIBO.md">Recibo</a></td></tr><tr><td>08/12 · AUD-20261208-02</td><td>Mesma prova para ACCC, CFBP, IMI, KACC, MAFF, MUCL, NCPPB e NRRL.</td><td>450 ocorrências passam a contexto (150 entradas).</td><td><a href="evidencias/deliveries/amp-agro-oito-colecoes-20261208/RECIBO.md">Recibo</a></td></tr><tr><td>08–09/12 · AUD-20261208-03/04</td><td><code>ATCC BAA 41</code> e <code>ATCC BAA-41</code> são um componente único.</td><td>118 locadores passam a contexto (21 painéis).</td><td><a href="evidencias/deliveries/amp-agro-atcc-baa-pg-20261209/RECIBO.md">Recibo</a></td></tr><tr><td>09/12 · AUD-20261208-05/06</td><td>Sufixo após designação infraespecífica fica com tipo <code>nao_determinado</code>.</td><td>443 contextos; sem TaxID, cepa ou isolado inferidos.</td><td><a href="evidencias/deliveries/amp-agro-infraespecificos-pg-20261209/RECIBO.md">Recibo</a></td></tr><tr><td>09/12 · AUD-20261208-07/08</td><td>Mesma regra para os demais sufixos com cauda estrutural.</td><td>4.592 contextos; 345 casos recusados e preservados.</td><td><a href="evidencias/deliveries/amp-agro-sufixos-pg-20261209/RECIBO.md">Recibo</a></td></tr><tr><td>10/12 · AUD-20261210-01</td><td>Quantitativo só com par alvo–medida demonstrado e concordante.</td><td>1.412 incompletos viram quantitativos; 6.431 retidos.</td><td><a href="evidencias/deliveries/amp-agro-vinculos-pg-20261210/RECIBO.md">Recibo</a></td></tr><tr><td>10/12 · AUD-20261210-03</td><td>Mesma guarda em painéis com vários ensaios (offline).</td><td>13 candidatos DRAMP e 605 dbAMP3, sem persistência nesta etapa.</td><td><a href="evidencias/deliveries/amp-agro-vinculos-multi-20261210/RECIBO.md">Recibo</a></td></tr><tr><td>10/12 · AUD-20261210-04/05</td><td>Cargas finais dos candidatos aprovados pelas guardas.</td><td>AUD-04: 634 novos registros. AUD-05: 539 representações DRAMP.</td><td><a href="evidencias/deliveries/amp-agro-alvos-clone-20261210/RECIBO.md">AUD-04</a> · <a href="evidencias/deliveries/amp-agro-restantes-clone-20261210/RECIBO.md">AUD-05</a></td></tr></tbody></table></div><h3>3. O que não foi decidido</h3><ul><li>O filtro <code>alvo.py</code> não foi aprovado como autoridade de atomicidade de alvo (<a href="evidencias/deliveries/amp-agro-vinculos-multi-20261210/RECIBO.md">comparação</a>).</li><li>Equivalência entre representações DRAMP: 999 grupos pendentes de célula primária e revisão humana.</li><li>24 alvos DRAMP marcados para revisão (HIV transfer e descrições coletivas) não têm retenção automática na rota atual. É preciso excluí-los de um novo lote até a revisão (<a href="evidencias/deliveries/amp-agro-vinculos-restantes-20261210/RECIBO.md">recibo</a>).</li><li>Dos 32 candidatos de correção de alvo, 16 seguem retidos; 13 descrições de ensaio viral permanecem inalteradas.</li><li>Contexto <code>nao_determinado</code>: manter o motivo atual ou criar novo estado.</li><li>Defeito conhecido e não corrigido: <code>54 nmol</code> lido como <code>54 nm</code> (<a href="evidencias/deliveries/amp-agro-vinculos-atomicos-20261209/DEFEITO-nmol.md">registro</a>).</li><li>Os 627 eventos candidatos continuam sem aplicação.</li></ul></section>
+
+<section id="estado"><h2>Estado observado e unidades de contagem</h2>
+<p>Entrada física identifica uma linha da fonte. Ocorrência identifica uma expressão localizada em um campo e segmento. Quantitativo é uma representação numérica reconstruída. Ensaio contável segue o contrato relacional vigente. A contagem de registros contáveis, isoladamente, ainda exige conferência da independência experimental na documentação.</p>
+<div class="table"><table><thead><tr><th>Indicador e denominador</th><th>Composição candidata vigente</th></tr></thead><tbody>
+<tr><td>Entradas físicas das sete fontes</td><td>105.819, conforme conservação documentada nas composições antecedentes</td></tr>
+<tr><td>Ocorrências quantitativas, incluindo representações vinculadas</td><td>175.857</td></tr>
+<tr><td>Ensaios contáveis pelo contrato vigente</td><td>170.843</td></tr>
+<tr><td>Representações quantitativas vinculadas, com equivalência pendente</td><td>5.014</td></tr>
+<tr><td>Grupos candidatos de representações vinculadas</td><td>999</td></tr>
+<tr><td>Ocorrências incompletas</td><td>38.137</td></tr>
+<tr><td>Ocorrências pendentes</td><td>81.032</td></tr>
+</tbody></table></div>
+<p>As últimas contagens foram transcritas do recibo de persistência final. Nesta atualização documental não houve nova consulta ao PostgreSQL. Os qualitativos, contextos e segmentos devem ser consultados no perfil da versão correspondente, evitando transportar automaticamente os totais de uma versão anterior.</p>
+<p><a href="evidencias/deliveries/amp-agro-restantes-clone-20261210/RECIBO.md">Recibo e limitações</a></p>
+</section>
+<section id="cronologia"><h2>Decisões, causas técnicas e resultados</h2>
+<p>Os identificadores AUD existentes permanecem no arquivo integral. Os itens seguintes complementam a leitura cronológica com a causa, a implementação, a validação e a consequência experimental.</p>
+<h3>05–06/12 · Intervalos e metadados microbiológicos</h3>
+<p>A correção de expressões intervalares preservou limites inferior e superior, operador, unidade e literal. O conjunto consolidado alcançou 168.814 quantitativos, com 8.686 acréscimos candidatos em relação aos 160.128 anteriores. Os acréscimos posteriores de quatro MICs do pareamento e nove MICs do bloco clínico DRAMP produziram 168.827. A diferença acumulada é 8.699. A origem experimental dos intervalos e a independência das observações mantêm a necessidade de documentação.</p>
+<p>A rota candidata <code>target_metadata_v1</code> utilizou contenção no locador do alvo e separação da medida para reclassificar 58.564 expressões como contexto. O incremento posterior de 480 locadores preservou 1.492 quantitativos. Uma redução de pendências por contextualização mantém significado próprio e não representa emissão de um novo ensaio.</p>
+<p><a href="evidencias/deliveries/amp-agro-target-metadata-incremental-20261205/RECIBO.md">Recibo e limitações</a></p>
+<p><a href="evidencias/deliveries/amp-agro-dramp-parcial-pg-20261206/RECIBO.md">Recibo e limitações</a></p>
+<p><a href="evidencias/deliveries/amp-agro-contexto-480-20261206/RECIBO.md">Recibo e limitações</a></p>
+
+<h3>08–09/12 · Coleções microbiológicas e ATCC BAA</h3>
+<p>O analisador estrutural já delimitava componentes de coleção que a rota contextual não reaproveitava. A implementação candidata <code>target_metadata_collection_v1</code> passou a usar essa prova, conservando literal, locador original, componente estrutural e separação da medida. Foram validados no clone 877 contextos CCARM e 450 de ACCC, CFBP, IMI, KACC, MAFF, MUCL, NCPPB e NRRL. A classe totalizou 1.327 ocorrências.</p>
+<p>No caso ATCC BAA, a gramática anterior aceitava um identificador sem espaço interno. A variante composta ficou como sufixo livre. O reconhecimento candidato de <code>ATCC BAA 41</code> e <code>ATCC BAA-41</code> preservou o componente integral e a contenção do fragmento histórico <code>BAA 41</code>. Os 118 locadores de 21 painéis passaram a contexto. A composição <code>integrada_atcc_baa_20261208</code> manteve 168.827 quantitativos e registrou 91.093 pendências. Simulação, reversão de dados e sequências, persistência e repetição com zero inserções constam do recibo.</p>
+<p><a href="evidencias/deliveries/amp-agro-ccarm-pg-colecoes-20261208/RECIBO.md">Recibo e limitações</a></p>
+<p><a href="evidencias/deliveries/amp-agro-oito-colecoes-20261208/RECIBO.md">Recibo e limitações</a></p>
+<p><a href="evidencias/deliveries/amp-agro-atcc-baa-pg-20261209/RECIBO.md">Recibo e limitações</a></p>
+
+<h3>09/12 · Sufixos em alvos com designação infraespecífica</h3>
+<p>A rota opt-in <code>context_suffix_structure</code> classificou como contexto 443 sufixos em 315 painéis, com tipo <code>nao_determinado</code>. A presença de patovar, subespécie ou sorovar no alvo permaneceu informação auxiliar. O parsing preservou o alvo reportado e não atribuiu TaxID ou identidade exata ao sufixo.</p>
+<p>Na expansão seguinte, 4.592 ocorrências foram reclassificadas em 2.282 painéis. A seleção original tinha 4.937 casos. Permaneceram 345 recusas, incluindo 242 motivos experimentais combinados, 88 fora da cauda estrutural e cinco em entradas protegidas por eventos candidatos. A composição <code>integrada_sufixos_20261209</code> registrou 86.058 pendências, 65.526 contextos e 52.890 segmentos pendentes ou incompletos, mantendo 168.827 quantitativos.</p>
+<p><a href="evidencias/deliveries/amp-agro-infraespecificos-pg-20261209/RECIBO.md">Recibo e limitações</a></p>
+<p><a href="evidencias/deliveries/amp-agro-sufixos-pg-20261209/RECIBO.md">Recibo e limitações</a></p>
+
+<h3>10/12 · Associação explícita entre alvo e medida</h3>
+<p>A rota candidata <code>quantitative_pair_occurrence</code> e a emissão existente por <code>fontes.ocorrencia_atomica</code> permitiram reconstruir pares demonstrados por locador e concordância de conteúdo. A validação offline dos 7.843 locadores em 2.455 entradas aprovou 1.412 registros atômicos e reteve 6.431 casos. Os 16 registros da amostra estão incluídos nos 1.412.</p>
+<p>A persistência em <code>integrada_vinculos_20261210</code> converteu exatamente 1.412 incompletos em quantitativos. Os 530 painéis completos e suas 7.409 ocorrências foram comparados, com preservação dos demais campos. A quantidade de quantitativos passou a 170.239 e a de incompletos a 38.729. Literais <code>=&gt;</code>, percentuais, fragmentos de incerteza e medidas discordantes continuaram sob as guardas documentadas.</p>
+<p><a href="evidencias/deliveries/amp-agro-vinculos-pg-20261210/RECIBO.md">Recibo e limitações</a></p>
+
+<h3>10/12 · Representações DRAMP, correções de alvo e encerramento dos 21.875 locadores</h3>
+<p>O ADR 0004 autorizou, no escopo DRAMP documentado, reconstrução por representação física com equivalência pendente. A primeira persistência acrescentou 4.448 representações e 889 grupos. As representações vinculadas ficaram fora da contagem de ensaios contáveis enquanto a equivalência permanecesse pendente.</p>
+<p>Em seguida, a composição <code>integrada_alvos_20261210</code> incorporou correções de alvo sustentadas pelas decisões registradas, 634 novos registros e a retenção de CR17 por identidade química não desambiguada. O último lote gerou a composição <code>integrada_restantes_20261210</code>, com 539 representações DRAMP adicionais, 17 alvos compostos como incompletos e CR86/Ab11 como incompletos.</p>
+<p>A população de 21.875 locadores está encerrada para esse processamento. Sua disposição final foi reconciliada por fonte e estado. Permanecem 7.832 incompletos dbAMP3 sem vínculo atômico e 6.981 pendentes DRAMP sem vínculo atômico. As demais disposições e suas unidades de contagem estão no recibo final.</p>
+<p><a href="evidencias/deliveries/amp-agro-vinculos-dramp-clone-20261210/RECIBO.md">Recibo e limitações</a></p>
+<p><a href="evidencias/deliveries/amp-agro-alvos-clone-20261210/RECIBO.md">Recibo e limitações</a></p>
+<p><a href="evidencias/deliveries/amp-agro-restantes-clone-20261210/RECIBO.md">Recibo e limitações</a></p>
+
+<h3>10/12 · Integração do código e reaplicação das decisões</h3>
+<p>A regressão de painel parcial revelou perda do caso “um alvo, várias medidas” em <code>sucessor.pares_por_span</code>. A correção em <code>_submedidas</code> restituiu esse caso. Para novos lotes de pares, a rota registrada utiliza <code>narrowed_pair_occurrence</code>, <code>pares.emitir_pares</code>, <code>sucessora.sql</code> e <code>vinculo_observacao.sql</code>.</p>
+<p>O comando existente <code>recorte.py --sete-fontes</code> foi ensaiado em 392 entradas estratificadas. A primeira execução mostrou camadas ausentes e 11 quantitativos que decisões anteriores mantinham retidos. A integração de <code>--decisoes</code> passou a reaplicar o artefato aprovado e a reter emissões fora da lista autorizada com <code>RETIDO_SEM_APROVACAO</code>.</p>
+<p>Após essa integração, 392/392 entradas e 1.993/1.993 quantitativos coincidiram, com zero extras. O resultado demonstra paridade por reaplicação das decisões. A rederivação por regras foi demonstrada para os intervalos dbAMP3 no escopo aprovado. Camadas CAMP/DRAMP e representações DRAMP ainda dependem da reaplicação documentada. A população completa permanece sem execução nessa rota.</p>
+<p><a href="evidencias/deliveries/amp-agro-consolidacao-reconstrucao-20261210/RECIBO.md">Recibo e limitações</a></p>
+<p><a href="evidencias/deliveries/amp-agro-lacunas-20261210/RECIBO.md">Recibo e limitações</a></p>
+<p><a href="evidencias/deliveries/amp-agro-lacunas-20261210/paridade-aprovada.json">Recibo e limitações</a></p>
+</section>
+<section id="representacoes"><h2>Reconstrução, equivalência e decisões curatoriais</h2>
+<p>O ADR 0004 mantém uma representação física por origem e liga os membros por locador em <code>evidencia.vinculo_observacao</code>. A resolução usa revisões em <code>evidencia.vinculo_resolucao</code>, com autoridade e justificativa. Em estado pendente, a independência permanece não demonstrada. Uma revisão de equivalência indica um representante. Uma revisão de independência permite contar os membros conforme a decisão. Uma nova revisão pendente suspende o efeito anterior sem apagar seu histórico.</p>
+<p><code>evidencia.representacao_situacao</code> alimenta as representações, ensaios contáveis, perfis e proteções curatoriais. Consultas que somam apenas <code>estado='quantitativo'</code> incluem cópias físicas. Na versão vigente, 175.857 = 170.843 contáveis + 5.014 representações vinculadas. Os 999 grupos ainda dependem de investigação documental e revisão humana.</p>
+<p>Os 238 eventos históricos e o lote de 627 candidatos permanecem preservados nos recibos. A aplicação transacional anterior foi revertida. Os 627 candidatos continuam sem aplicação definitiva. A preservação das 303 âncoras MIC e das 223 leituras PepDB integra a verificação, junto às chaves de autoridade e às versões físicas.</p>
+<p>As estruturas preenchidas com fixtures e a aplicação real de eventos candidatos constituem ensaios de escopo distinto. A etapa de materialização curatorial permanece pendente. As views de treinamento vazias no clone limitam a demonstração de comportamento com casos positivos reais.</p>
+<p><a href="evidencias/docs/adr/0004-reconstrucao-por-representacao-fisica-dramp.md">ADR 0004 com estado, implementação e limites</a></p>
+<p><a href="evidencias/deliveries/amp-agro-restantes-clone-20261210/RECIBO.md">Recibo e limitações</a></p>
+</section>
+<section id="reproducao"><h2>Procedimento manual reproduzível</h2>
+<p>Uma pesquisadora pode conduzir o processo por inspeção do RAW, execução de testes e conferência SQL. Para cada alteração, registrar a função responsável, reproduzir a falha, verificar um controle positivo, aplicar a correção mínima e comparar o painel integral por locador e conteúdo. Conferir alvos, endpoints, operadores, limites, unidades, referências, contextos e proveniência antes de aceitar um lote.</p>
+<ol><li>Localizar o arquivo RAW autenticado, a seleção e o manifesto. Conferir SHA-256 e versão de origem.</li><li>Executar o teste dirigido que reproduz o defeito. Registrar o código de saída e o resultado antes da alteração.</li><li>Executar a correção candidata no painel completo. Comparar cada ocorrência com a predecessora e conservar as pendências sem prova suficiente.</li><li>Executar regressões dos módulos afetados e conferir todos os quantitativos anteriormente existentes.</li><li>Em operação PostgreSQL autorizada, verificar fisicamente o destino, socket, porta e banco. Simular em transação revertida, comparar os dados e os estados das sequências, então persistir somente após aprovação das guardas.</li><li>Repetir a operação para conferir idempotência e selecionar uma representação vigente por entrada física em composição sucessora imutável.</li><li>Arquivar código, diferenças locais, configurações, seleções, payloads, SQL, mapas de identidade, recibos e hashes.</li></ol>
+<h3>Conferir a paridade já produzida</h3>
+<p>Na raiz do repositório, os comandos abaixo leem os artefatos documentados.</p>
+<pre>python3 - &lt;&lt;'PYTHON'
+import json
+from pathlib import Path
+p = Path('deliveries/amp-agro-lacunas-20261210/paridade-aprovada.json')
+r = json.loads(p.read_text())
+assert r['total']['entradas'] == r['total']['identicas'] == 392
+assert r['quantitativos']['quant_referencia'] == 1993
+assert r['quantitativos']['quant_reproduzidos'] == 1993
+assert r['quantitativos']['quant_sem_aprovacao'] == 0
+print('Paridade documentada conferida')
+PYTHON</pre>
+<h3>Reproduzir o recorte em PostgreSQL isolado</h3>
+<p>Requer checkout do código, insumos RAW/clean, dependências previstas na CI e um cluster PostgreSQL descartável preparado. Substituir <code>SOCKET</code> por seu socket privado. A execução altera o banco descartável indicado. Os comandos foram transcritos do procedimento validado, sem nova execução nesta atualização.</p>
+<pre>export PYTHONPATH=.
+export SOCKET=/caminho/do/socket-privado
+psql -h "$SOCKET" -d postgres -c 'CREATE DATABASE amp_agro_reconstrucao'
+python deliveries/amp-agro-v2-postgresql-candidate/recorte.py   --sete-fontes --socket "$SOCKET" --banco amp_agro_reconstrucao   --decisoes deliveries/amp-agro-lacunas-20261210/decisoes   --entradas deliveries/amp-agro-consolidacao-reconstrucao-20261210/entradas.txt</pre>
+<p>O esquema resultante do procedimento é <code>aprovada</code>. O manifesto de decisões inclui 15.753 entradas e a lista aprovada de 175.857 identificadores quantitativos, com checagem do hash físico, proveniência e proteção das âncoras. O pacote HTML documenta a execução. A reprodução dos dados requer também esses insumos, o código e os payloads.</p>
+<p><a href="evidencias/deliveries/amp-agro-lacunas-20261210/RECIBO.md">Recibo e limitações</a></p>
+<p><a href="evidencias/deliveries/amp-agro-lacunas-20261210/decisoes/manifesto.json">Recibo e limitações</a></p>
+</section>
+<section id="testes"><h2>Testes e limitações computacionais</h2>
+<p>A execução integral registrada teve 2.470 testes aprovados, 19 pulados, sete falhas e nove erros. Três falhas P3 relacionadas à cota do tmpfs foram retestadas com temporários em SSD e aprovadas em 1.462 segundos. Sete erros dependiam das versões das ferramentas de homologia e dois da ausência do replay histórico. Quatro falhas foram classificadas como preexistentes. A classificação não demonstrou regressão nova atribuível à implementação avaliada.</p>
+<p>A configuração registrada para a suíte é <code>TMPDIR=/var/tmp python -m pytest -q</code>, em ambiente compatível com a CI, Python 3.13 e dependências versionadas do projeto. O resultado global ainda exige resolução das falhas ambientais e preexistentes. As regressões dirigidas aprovadas têm o escopo de cada recibo.</p>
+<p>A falha de <code>test_p4_painel_parcial_e_multiplas_medidas</code> aparece nos recibos históricos e teve correção posterior em <code>_submedidas</code>, conforme o registro de integração. Esse encadeamento preserva o resultado anterior e identifica sua sucessora.</p>
+<p><a href="evidencias/deliveries/amp-agro-consolidacao-reconstrucao-20261210/resultados/classificacao.md">Classificação detalhada das falhas e erros</a></p>
+<p><a href="evidencias/deliveries/amp-agro-consolidacao-reconstrucao-20261210/RECIBO.md">Recibo e limitações</a></p>
+</section>
+<section id="pendencias"><h2>Pendências científicas e condições de continuidade</h2>
+<ul><li>Equivalência entre exportações DRAMP em 999 grupos, exigindo célula primária e revisão humana.</li><li>Identidade química BP367/BP371, divergência hexanoíla/butanoíla de BP367 e independência dos intervalos reportados.</li><li>Seis locadores relacionados a Hirano e Liu, com associações explícitas no RAW e confirmação na tabela primária ainda pendente.</li><li>Alvos suspeitos, compostos sem referência, descrições virais herdadas e decisões de retenção detalhadas no recibo final.</li><li>Materialização governada dos 627 eventos candidatos, com chaves históricas e físicas e autorização própria.</li><li>Replay histórico independente, dependências externas e testes ambientais remanescentes.</li><li>Execução integral medida da rota consolidada, disponibilidade durável dos manifestos locais e preservação do código fora do Git.</li><li>Conferência atualizada do destino, backup, simulação, reversão e autorização antes da futura incorporação oficial.</li></ul>
+<p>A próxima operação proposta é a execução integral controlada da rota com decisões, mediante autorização, comparando a composição resultante à aprovada. O estágio atual continua candidato. A seleção treinável requer conclusão da reconstrução e revisão científica específica.</p>
+<p><a href="evidencias/deliveries/amp-agro-restantes-clone-20261210/RECIBO.md">Recibo e limitações</a></p>
+<p><a href="evidencias/deliveries/amp-agro-lacunas-20261210/RECIBO.md">Recibo e limitações</a></p>
+</section>
+<section id="arquivo"><h2>Arquivo de evidências e anotações anteriores</h2>
+<p>Os recibos e o JSON integral abaixo foram copiados byte a byte. O manifesto fornece caminho original, tamanho e SHA-256. Anotações anteriores permanecem com seus textos e identificadores. O limite do importador antigo de 12.000 caracteres por campo continua aplicável à importação de checkpoints. A leitura deste capítulo e o download do arquivo integral preservam o conteúdo completo.</p>
+<p><a href="evidencias/manifesto.json">Manifesto das evidências incluídas</a></p>
+
+<p><a href="evidencias/deliveries/amp-agro-restantes-clone-20261210/AMP-Agro_checkpoints_integral.json">Baixar o JSON integral preservado</a></p>
+<h3>Consultar os recibos originais</h3>
+<details><summary>deliveries/amp-agro-target-metadata-incremental-20261205/RECIBO.md</summary><pre># AUD-20261206-01 · Reconstrução contextual incremental
+
+A preparação, os lotes offline e a simulação ocorreram em 05/12/2026. A versão física `identificadores-cand-20261205` e a composição `integrada_identificadores_20261205` foram gravadas em 06/12/2026, exclusivamente no clone PostgreSQL. Os nomes conservam a data da preparação. A identidade do banco, diretório de dados, socket privado, porta 55496 e ausência de TCP foram verificadas nos scripts. O manifesto base regenerado coincidiu byte a byte com o autenticado. Sua SHA-256 é `dae9b4ec5a1ef976319d78666a6b2c4979e96cd83b6139dc237d2e79c2095ddb`.
+
+A rota, a seleção, a triagem, os 14 arquivos RAW, os envelopes dos lotes de eventos e os pacotes de referência foram conferidos por SHA-256. O piloto durou 3,34 s, mediu 278.628 KiB de RSS máximo e gravou 1.361.592 bytes comprimidos. Os lotes restantes duraram 1 min 7,96 s e registraram 291.160 KiB de RSS máximo. O primeiro lote após o piloto teve uma interrupção de 3,57 s. A diferença entre nulo e campo CSV vazio foi tratada na comparação de provas, e o piloto autenticado foi reaproveitado. Todos os lotes de saída têm hashes e recibos. A execução confrontou o payload inteiro e os conteúdos por locador, com metadados de leitura e proveniência preservados.
+
+## Transições observadas
+
+| Fonte | Entradas | Segmentos comparados | Pendente → contexto | Pendente preservado | Incompleto preservado | Quantitativo preservado |
+|---|---:|---:|---:|---:|---:|---:|
+| dbAMP3 | 8.213 | 74.035 | 41.094 | 11.778 | 14.008 | 65.783 |
+| DRAMP | 4.605 | 11.295 | 17.470 | 17.224 | 753 | 23.445 |
+| **Total** | **12.818** | **85.330** | **58.564** | **29.002** | **14.761** | **89.228** |
+
+As **191.555 ocorrências** dos painéis foram comparadas integralmente. A única mudança aprovada foi a reclassificação de 58.564 pendentes como contexto do alvo. O literal, os offsets, a disposição anterior e o identificador microbiológico estão na prova de cada ocorrência. Os 89.228 quantitativos dos painéis substituídos mantiveram o JSON experimental e os locadores, incluindo alvo, endpoint, operadores, intervalos, unidades, métodos e referências quando reportados. As 93.001 entradas restantes seguem suas representações físicas anteriores. Não houve novo quantitativo, perda, alteração de disposição de incompleto, duplicação introduzida ou mudança da disposição da leitura física. As evidências qualitativas permaneceram na composição.
+
+A matriz possui fonte, arquivo, linha, campo, segmento, span, ocorrência e estado anterior/sucessor. Houve contextualização em 50.010 segmentos. Desses, 42.997 deixaram de ter pendência ou incompletude e 7.013 ainda contêm outra ocorrência pendente ou incompleta. A comparação por segmento foi feita a partir da matriz de ocorrências e confirmou a diferença medida pelo PostgreSQL. As 9.387 prováveis, 2.222 ambíguas e 21.085 fora da seleção lexical permanecem fora da reclassificação. Os dois primeiros grupos não foram usados como prova para emitir medidas. Nenhuma das 58.564 selecionadas precisou ser recusada após a conferência integral.
+
+A auditoria dirigida de CAMP e DBAASP examinou três entradas de cada fonte. As ocorrências CAMP preservam identificadores no alvo junto de medidas emitidas pelo parser dedicado. Em DBAASP, alvo, endpoint, valor e unidade estão em colunas distintas. O mesmo defeito não foi confirmado nesses seis exemplos. A rota não foi aplicada a essas fontes.
+
+## Inventário da composição
+
+| Métrica | Referência | Sucessora |
+|---|---:|---:|
+| Entradas físicas | 105.819 | 105.819 |
+| Quantitativos | 168.814 | 168.814 |
+| Qualitativos | 97 | 97 |
+| Incompletos | 40.141 | 40.141 |
+| Pendentes | 151.597 | 93.033 |
+| Ocorrências de contexto do alvo | 0 | 58.564 |
+| Linhas contextuais | 3.433 | 3.433 |
+| Segmentos com pendência ou incompletude | 102.147 | 59.150 |
+| Ocorrências com `UNKNOWN_ENDPOINT` | 91.258 | 32.694 |
+| Ocorrências com `SEM_VINCULO_ATOMICO` | 61.397 | 61.397 |
+
+Os denominadores foram produzidos diretamente nas duas composições. A unidade de contagem dos segmentos é o locador por entrada e campo. Linhas contextuais e ocorrências contextuais são métricas distintas.
+
+## Simulação, persistência e repetição
+
+A simulação levou 1 min 37,18 s no cliente PostgreSQL, terminou em ROLLBACK e devolveu a versão candidata ao estado ausente. A leitura, as ocorrências, o schema, as três sequências verificadas e os digests protegidos coincidiram antes e depois da reversão. A persistência levou 2 min 00,47 s, inseriu 12.818 leituras e 191.555 ocorrências e recompôs exatamente uma seleção para cada uma das 105.819 entradas. Seu perfil coincidiu com a simulação. O identificador físico observado está em `persistir-estado-depois.txt`. Em 1 min 29,29 s, a repetição confirmou zero inserções e digests e estados de sequência idênticos. Todas as verificações usaram as mesmas 26 saídas autenticadas.
+
+A exportação independente após a repetição confirmou o perfil e o manifesto. SHA-256 do CSV descomprimido: `746035057611814e2b0c2f2abab757096378745ed7273dffa1151625a35914e8`. A primeira conferência local desse CSV com os payloads atingiu o limite padrão do leitor Python para um campo. O limite foi ajustado para a leitura do arquivo autêntico e a conferência passou sem repetir nenhuma gravação ou exportação SQL.
+
+O maior RSS do cliente PostgreSQL nos três modos foi 11.396 KiB. O maior RSS amostrado do backend foi 339.312 KiB, incluindo mapeamentos compartilhados. Os payloads comprimidos somam 56.400.239 bytes. O PostgreSQL mediu 370.099.745 bytes no somatório lógico das ocorrências da versão física, 17.084.329 bytes nas leituras e 10.420.224 bytes para a tabela de seleção com índices. O banco do clone após a operação tinha 2.793.536.535 bytes em disco. Essas medidas não são aditivas. O espaço livre no SSD era aproximadamente 19 GiB antes da simulação e 17 GiB após a persistência. O tmpfs não recebeu os arquivos de dados desta execução.
+
+## Curadoria protegida
+
+Os 627 eventos foram reavaliados por ID e seleção física. As 303 âncoras MIC e as 223 leituras PepDB continuam no mesmo conteúdo experimental. Os 238 eventos históricos e os lotes original e sucessor mantiveram seus digests. Os vínculos e pareceres continuaram no estado observado do clone. **17 eventos sobre 12 âncoras** passaram a apontar para outra versão física. Quinze estão entre os 144 eventos que já haviam trocado de versão. Os outros dois pertencem ao dbAMP3. A troca mantém o ID da ocorrência e seu hash. O arquivo `eventos-sucessora.csv` conserva o mapa, e os arquivos de eventos históricos e sucessores ficaram preservados e sem aplicação.
+
+A próxima etapa para qualquer aplicação do lote é revisar essas 17 chaves técnicas na interface que distingue autoridade anterior e versão física vigente. As 32.694 ocorrências ainda com `UNKNOWN_ENDPOINT` continuam disponíveis para a curadoria. Não houve execução da suíte geral, restauração integral do backup ou incorporação oficial. O precedente de 34 falhas por cota do tmpfs e o replay histórico independente pendente permanecem anotados.
+</pre></details>
+<details><summary>deliveries/amp-agro-dramp-parcial-pg-20261206/RECIBO.md</summary><pre># AUD-20261206-06 — Validação PostgreSQL e inventário de representações
+
+## Validação do painel
+
+A versão física `dramp-parcial-cand-20261206` e a composição `integrada_parcial_dramp_20261206` foram persistidas exclusivamente no clone dedicado `amp_agro_intervalos_teste`, porta 55496 e socket privado. O destino foi conferido por banco, diretório de dados e configuração sem TCP. A seleção de `integrada_pareamento_20261206` permaneceu imutável. Somente uma entrada mudou de versão física na sucessora.
+
+A comparação em SQL verificou o envelope anterior integral, os campos RAW e a proveniência. As 14 ocorrências do painel foram preservadas por ID e locador. Nove passaram de pendente a quantitativo, quatro quantitativos anteriores mantiveram o conteúdo integral, e a pendência restante ficou preservada. O caso `Salmonella typhoid A` mantém o literal `MIC=62.5 µg/ml`, operador `=`, referência reportada `15808901`, o locador da medida `[282,296)` e o locador do alvo `[260,280)`. O recibo da simulação lista os nove alvos, valores, operadores, unidades, locadores, referências e hashes. O recorte conserva o nome reportado e a unidade de concentração de massa, sem atribuição de identidade taxonômica, escopo agrícola ou atividade.
+
+Foram conferidas as quatro representações físicas de DRAMP03931. Três compartilham sequência e modificação reportadas, painel integral e referência. A quarta não carrega o mesmo painel. A versão antibacteriana tinha quatro quantitativos antes da operação. As outras três tinham zero e conservaram integralmente seus registros e suas versões. As nove emissões são acréscimos líquidos à composição. A existência das outras duas cópias textuais permanece registrada.
+
+O primeiro ensaio reverteu automaticamente ao sinalizar uma diferença entre o agregado SQL vazio e o array vazio de uma representação. A consulta passou a representar ambos por um array vazio. A simulação aprovada demonstrou rollback dos dados e das três sequências. A persistência produziu o mesmo perfil da simulação, e a repetição realizou zero novas inserções.
+
+| Métrica | Referência | Sucessora |
+|---|---:|---:|
+| Entradas físicas | 105.819 | 105.819 |
+| Quantitativos | 168.818 | 168.827 |
+| Pendentes | 93.027 | 93.018 |
+| Incompletos | 40.141 | 40.141 |
+| Segmentos com pendência ou incompletude | 59.149 | 59.149 |
+
+O segmento clínico conserva uma pendência, por isso a contagem de segmentos permanece igual. Foram conferidos por chave física e evidência já autenticada as **303 âncoras MIC**, as **223 leituras PepDB**, o lote de **627 eventos candidatos** e os **238 eventos históricos**. Nenhum evento aponta para o painel substituído e nenhuma chave física do lote mudou. As contagens e o digest do histórico permaneceram iguais antes e depois da operação. O clone foi encerrado.
+
+## Inventário e seleção futura
+
+O inventário consultou 880 entradas da versão de referência e reutilizou as 2.891 associações tecnicamente sustentadas da classificação anterior. A consulta incluiu todas as exportações dos IDs relevantes e, para as 73 ocorrências, outras entradas com sequência reportada exatamente igual. O comparador preserva endpoint e operador, compara aliases de unidade sem converter medidas e mantém limites distintos de valores pontuais. O inventário inclui locadores, sequência e química reportadas, referências, campos de preparação, método quando disponível em campo dedicado, quantitativos anteriores e diferenças por representação. Os campos originais são preservados em `inventario-pg.jsonl.gz`.
+
+| Classe dos 609 grupos | Grupos | Ocorrências | Resultado |
+|---|---:|---:|---|
+| A · Equivalência experimental documentada | 0 | 0 | Nenhum grupo alcançou prova documental de identidade da observação. |
+| B · Coincidência textual com equivalência experimental não demonstrada | 599 | 2.774 | A comparação não encontrou diferenças nos campos reportados dos membros. |
+| C · Coincidência parcial | 10 | 44 | O painel é coincidente e há diferenças auxiliares em `Binding_Traget` ou `Protein_existence`. |
+| D · Evidências demonstradamente distintas | 0 | 0 | As evidências disponíveis não demonstraram esta situação dentro dos grupos. |
+| E · Correspondência inconclusiva | 0 | 0 | A classe aparece separadamente nas relações com exportações alternativas, quando o par literal não se localiza. |
+
+Os membros dos grupos mantêm seus IDs físicos. `grupos-609.jsonl` inclui uma ação documental por grupo. A identidade da célula observacional exige tabela ou locador primário, preparação, alvo e condição, com comparação dos campos divergentes nos dez grupos C. Nos demais grupos B, priorizar a conferência de uma fonte primária por referência e preparação. Reutilizar a mesma prova para os membros com a mesma célula documentada e encaminhar apenas divergências para análise individual. O nome da exportação serve à proveniência.
+
+Entre as 73 ocorrências de 16 entradas fora dos grupos, a busca por assinatura quantitativa já emitida não encontrou correspondência no escopo consultado. **50** têm outra representação textual a conciliar, **13** precisam de conferência de referência e **quatro** referem-se a linhagens celulares em revisão separada. **Seis locadores em quatro entradas** ficaram na próxima seleção investigativa. As fontes reportam PMID 33369262 para DRAMP29032/DRAMP29033 e PMID 28833783 para DRAMP21502/DRAMP21503. Essas referências devem ser conferidas por célula e preparação antes de selecionar qualquer emissão. Outras formas sob o mesmo ID ou com sequência idêntica foram retidas no inventário. A busca não demonstra ausência de redundância em sequências diferentes ou anotadas de forma distinta.
+
+## Contrato de reconciliação e D1.3
+
+O leitor DRAMP preserva `clean_id`, linha, representação e proveniência. `reconcile_records` em `src/curation/normalized/reconcile.py` constrói grupos `OVERLAPPING_REPRESENTATION` por `DRAMP_ID` e assinaturas de exportação. `NormalizedReconciliationRecord` conserva membros separados, campos de evidência e preferências quando governadas. Em DRAMP, `equivalent_panel_representations` sinaliza painéis compartimentados em campos de uma entrada. O grupo P3 não expressa, por par e célula experimental, a justificativa para dispensar uma emissão redundante entre exportações. O contrato existente é útil para a identidade física e o vínculo estrutural.
+
+A proposta para revisão é um vínculo externo por locador de observação, com ID do grupo estrutural, IDs físicos e spans dos membros, referência e célula de autoridade, decisão de representação, justificativa e ação documental. Até a autoridade ser confirmada, registrar que o pareamento está tecnicamente resolvido e que a reconciliação de representações continua pendente por um motivo específico. Preservar os originais mesmo após eventual escolha de um representante. A proposta permanece sem alteração de contrato ou materialização.
+
+A busca dirigida localizou uma **nota retrospectiva** no Caderno do Obsidian que usa o identificador literal D1.3, descreve a emissão por associação resolvida com identidade posicional e conserva as pendências. O registro reproduzível da busca inclui o hash e o trecho da nota, ADRs, manifestos, governança, Git e os testes correlatos. O ato primário de aprovação permanece sem localização. A compatibilidade com o princípio informado foi conferida sem declarar conformidade documental integral.
+
+## Reprodução
+
+Antes de qualquer transação, autenticar os insumos e conferir a identidade física do clone. Use um clone no estado anterior à criação da versão candidata e uma cópia de trabalho da entrega no mesmo diretório pai para conservar os recibos. O [procedimento anterior](../amp-agro-pareamento-pg-20261206/RECIBO.md) documenta a inicialização com socket privado e TCP desativado. Da raiz do workspace:
+
+```bash
+D=deliveries/amp-agro-dramp-parcial-pg-20261206
+A=deliveries/amp-agro-dramp-parcial-candidato-20261206
+P=deliveries/amp-agro-pareamento-pg-20261206
+R=deliveries/amp-agro-curadoria-rollback-20261206
+sha256sum -c &quot;$D/SHA256SUMS.txt&quot; --quiet
+sha256sum -c &quot;$A/SHA256SUMS.txt&quot; --quiet
+sha256sum -c &quot;$P/SHA256SUMS.txt&quot; --quiet
+sha256sum -c &quot;$R/SHA256SUMS.txt&quot; --quiet
+python3 &quot;$D/preparar.py&quot;
+bash &quot;$D/operar.sh&quot; simular
+bash &quot;$D/operar.sh&quot; persistir
+python3 &quot;$D/preparar-inventario.py&quot;
+bash &quot;$D/extrair.sh&quot;
+PYTHONPATH=. PYTHONDONTWRITEBYTECODE=1 python3 &quot;$D/inventariar.py&quot; &gt; &quot;$D/inventario-resumo.json&quot;
+bash &quot;$D/buscar-d1-3.sh&quot;
+python3 &quot;$D/checkpoint.py&quot;
+node &quot;$D/validar-importacao.mjs&quot;
+```
+
+A etapa `persistir` exige a prova do rollback e inclui a repetição. A mesma consulta de inventário pode ser reproduzida dos dados comprimidos preservados, sem abrir o clone. O Caderno local mantém AUD-20261206-05 e os checkpoints legados e acrescenta AUD-20261206-06. O incremento foi importado, reimportado e exportado em armazenamento isolado compatível. O site permaneceu sem publicação.
+</pre></details>
+<details><summary>deliveries/amp-agro-contexto-480-20261206/RECIBO.md</summary><pre># AUD-20261206-08 — Validação dos 480 locadores contextuais
+
+O clone dedicado recebeu a versão física `contexto-480-cand-20261206` e a composição `integrada_contexto_480_20261206`. A referência `integrada_parcial_dramp_20261206` continua disponível. O carregador verificou banco, porta, diretório de dados, socket e ausência de TCP antes da transação.
+
+| Indicador | Referência | Sucessora candidata |
+|---|---:|---:|
+| Entradas físicas | 105.819 | 105.819 |
+| Quantitativos | 168.827 | 168.827 |
+| Qualitativos | 97 | 97 |
+| Incompletos | 40.141 | 40.141 |
+| Pendentes | 93.018 | 92.538 |
+| Contextos do alvo | 58.566 | 59.046 |
+| Segmentos com pendência ou incompletude | 59.149 | 58.807 |
+
+## Comparação dos painéis
+
+A rota existente `target_metadata_v1` reclassificou 370 locadores em 128 entradas dbAMP3 e 110 locadores em 60 entradas DRAMP. Os 480 locadores ocupam 430 segmentos. Em 342 deles, deixou de haver qualquer pendência ou incompletude. Os demais 88 conservaram pelo menos uma. Os literais e spans foram comparados com o campo RAW completo. Em cada transição, o fragmento ficou inteiramente dentro do identificador e do alvo, separado do locador da medida associada. `provas.jsonl` registra o antes e depois.
+
+As 188 entradas continham 3.472 ocorrências, incluindo 1.492 quantitativos, 294 incompletos, 700 contextos preexistentes e 506 pendências fora da seleção, integralmente preservados. Destas, 97 já tinham indicação de ambiguidade na triagem anterior, 85 no dbAMP3 e 12 no DRAMP. Nenhuma ocorrência qualitativa estava nesses painéis. A composição manteve as 97 qualitativas da referência. Não houve emissão de novo quantitativo ou perda de medida.
+
+Os 627 eventos foram conferidos sem aplicação e sem alteração de chave física nesta composição. Foram conferidas as 303 âncoras MIC, as 223 leituras PepDB e os 238 eventos históricos. Os seis locadores de Hirano e Liu permanecem pendentes de confirmação na tabela primária apesar do vínculo explícito no RAW. O conteúdo de DRAMP21503 preserva o operador `=`. As três alternativas de reconciliação entre exportações continuam no [recibo AUD-20261206-07](../amp-agro-dramp-documental-20261206/RECIBO.md).
+
+A primeira simulação foi interrompida durante uma consulta de conferência lenta. A comparação passou a usar as chaves físicas das ocorrências, com os mesmos critérios. Na simulação aprovada, os instantâneos antes e depois do rollback foram idênticos, incluindo dados candidatos, seleção da referência, histórico e três sequências. Na repetição da carga, zero leituras e zero ocorrências foram inseridas, com estado final idêntico ao persistido. As contagens diretas da simulação corresponderam às da persistência.
+
+## Reprodução
+
+Na raiz do repositório, com o clone dedicado e o socket privado disponíveis, execute
+
+```bash
+d=deliveries/amp-agro-contexto-480-20261206
+sha256sum -c &quot;$d/SHA256SUMS.txt&quot;
+sha256sum -c &quot;$d/fontes.sha256&quot;
+bash &quot;$d/extrair.sh&quot;
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. python3 &quot;$d/reconstruir.py&quot; &gt; &quot;$d/offline.json&quot;
+python3 &quot;$d/conferir-ambiguos.py&quot; &gt; &quot;$d/ambiguos.json&quot;
+python3 &quot;$d/preparar-sql.py&quot;
+bash &quot;$d/operar.sh&quot; simular
+python3 &quot;$d/conferir-perfil.py&quot;
+bash &quot;$d/operar.sh&quot; persistir
+```
+
+Use para reprodução integral um clone isolado no estado da referência, antes da criação da sucessora. `operar.sh persistir` executa também a repetição e confere o estado resultante. Para consultar o estado persistido sem escrever, rode `psql` no socket privado com `-X -At -v ON_ERROR_STOP=1 -f &quot;$d/estado.sql&quot;`. Os logs registram as verificações executadas.
+
+O JSON integral preserva AUD-20261206-07 e as anotações anteriores. O incremento usa o campo `principal` para registrar a validação isolada de uma futura incorporação. A referência local do importador foi testada com `backup` ocupado. Se `principal` já estiver preenchido no destino, o importador conserva a anotação presente. O site não foi publicado.
+</pre></details>
+<details><summary>deliveries/amp-agro-ccarm-pg-colecoes-20261208/RECIBO.md</summary><pre># AUD-20261208-01 — CCARM no clone e oito coleções offline
+
+## CCARM validado e persistido no clone
+
+A carga autenticada de 138 painéis compôs `integrada_ccarm_20261208`, mantendo `integrada_contexto_480_20261206` imutável. O SQL conferiu banco, diretório, porta, socket privado e ausência de conexão TCP. A máquina tinha 18 GiB livres no volume do clone e 6,3 GiB de memória disponível na verificação inicial.
+
+A simulação conferiu integralmente as 4.748 ocorrências dos painéis. Os únicos deltas, além da versão física, foram os 877 locadores convertidos em contexto. O rollback conservou dados e estados das três sequências. Uma tentativa de persistência foi interrompida antes do commit por um caminho relativo de inclusão do SQL. A execução seguinte confirmou o estado revertido antes de carregar e confirmou a persistência. A repetição inseriu zero leituras e zero ocorrências. Os 2.356 quantitativos e as 90 pendências fora da seleção CCARM permaneceram íntegros.
+
+| Indicador contado no PostgreSQL | Referência | Sucessora CCARM |
+|---|---:|---:|
+| Entradas físicas | 105.819 | 105.819 |
+| Quantitativos | 168.827 | 168.827 |
+| Qualitativos | 97 | 97 |
+| Incompletos | 40.141 | 40.141 |
+| Pendentes | 92.538 | 91.661 |
+| Contextos do alvo | 59.046 | 59.923 |
+| Segmentos pendentes ou incompletos | 58.807 | 57.935 |
+
+As 138 entradas passaram a selecionar `ccarm-cand-20261208` e conservaram os IDs de ocorrência. O SQL conferiu os 627 eventos candidatos, as 303 âncoras MIC, as 223 leituras PepDB, os 238 históricos e os seis locadores documentais protegidos. Nenhuma chave física do lote foi alterada e nenhum evento foi aplicado. O clone foi encerrado após a extração somente leitura dos painéis das outras coleções.
+
+## Oito coleções avaliadas exclusivamente offline
+
+A amostra de 17 painéis cobriu as oito coleções e ambas as fontes. Aceitou 74 locadores e preservou os 286 quantitativos da amostra. A execução completa reconciliou 450 locadores em 450 segmentos de 150 entradas distintas. Nove locadores de outras coleções em duas entradas passaram a usar a versão física CCARM e conservaram seu conteúdo. O arquivo de provas registra representação literal, alvo, medida, identificador e versões.
+
+| Coleção | Fonte | Ocorrências | Segmentos | Entradas | Aceitas |
+|---|---|---:|---:|---:|---:|
+| ACCC | dbAMP3 | 26 | 26 | 10 | 26 |
+| CFBP | dbAMP3 | 15 | 15 | 15 | 15 |
+| IMI | dbAMP3 | 128 | 128 | 60 | 128 |
+| KACC | dbAMP3 | 38 | 38 | 12 | 38 |
+| KACC | DRAMP | 10 | 10 | 5 | 10 |
+| MAFF | dbAMP3 | 79 | 79 | 30 | 79 |
+| MUCL | dbAMP3 | 126 | 126 | 23 | 126 |
+| NCPPB | dbAMP3 | 12 | 12 | 5 | 12 |
+| NRRL | dbAMP3 | 16 | 16 | 6 | 16 |
+
+Os totais de entradas por coleção podem se sobrepor. A rota `target_metadata_collection_v1` aceitou os 450 locadores sem mudar a implementação. A comparação integral preservou 1.651 quantitativos, 310 incompletos, 541 contextos anteriores e 284 pendências fora da seleção. O recorte não continha ocorrências qualitativas. Não houve novas medidas, perdas, duplicações, associações indevidas ou defeitos novos observados. Permanecem fora do recorte as representações que não pertenciam à seleção estrutural. Os 150 payloads das outras coleções ficaram preparados para futura autorização. A interseção offline dos painéis com o lote de 627 eventos foi zero.
+
+## Reprodução
+
+Execute na raiz do repositório. As operações PostgreSQL exigem o clone privado ativo. A persistência CCARM abaixo destina-se a uma reprodução autorizada em clone sem a versão sucessora. Os arquivos do estado inicial e da simulação dão a prova de rollback.
+
+```bash
+d=deliveries/amp-agro-ccarm-pg-colecoes-20261208
+cc=deliveries/amp-agro-ccarm-candidato-20261208
+sha256sum -c &quot;$d/SHA256SUMS.txt&quot;
+sha256sum -c &quot;$d/insumos.sha256&quot;
+bash &quot;$cc/simular-futuro.sh&quot;
+(cd &quot;$cc&quot; &amp;&amp; sha256sum simulacao{,-antes,-depois}.log) &gt; &quot;$d/simulacao.sha256&quot;
+bash &quot;$d/persistir-ccarm.sh&quot;
+bash &quot;$d/extrair-colecoes.sh&quot;
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. python3 &quot;$d/colecoes.py&quot; amostra &gt; &quot;$d/amostra.json&quot;
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. python3 &quot;$d/colecoes.py&quot; completo &gt; &quot;$d/colecoes-offline.json&quot;
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. python3 -m pytest -q -p no:cacheprovider \
+  tests/curation/parsing/test_target_collection_context_candidate.py
+python3 &quot;$d/checkpoint.py&quot;
+node &quot;$d/validar-importacao.mjs&quot;
+```
+
+Foram executados 12 testes dirigidos com aprovação. As 79 regressões anteriores permanecem registradas no recibo offline CCARM. Nenhuma suíte geral foi iniciada. A versão física proposta no mapa das oito coleções ainda não existe no clone. O importador de referência confirmou uma inclusão, zero na reimportação e preservação das anotações existentes. O incremento usa o único campo livre suportado no JSON de referência, `benchmark`, para registrar o pré-requisito de curadoria. No destino, um campo ocupado será preservado. O site não foi publicado.
+</pre></details>
+<details><summary>deliveries/amp-agro-oito-colecoes-20261208/RECIBO.md</summary><pre># AUD-20261208-02 — Oito coleções no clone e próxima prova estrutural
+
+## Resultado PostgreSQL
+
+O clone privado validou e persistiu apenas os 150 payloads previamente aprovados. A referência `integrada_ccarm_20261208` permaneceu imutável. A sucessora `integrada_colecoes_20261208` seleciona a versão física `colecoes-contexto-cand-20261208` nas 150 entradas autorizadas. A simulação comparou integralmente os painéis por conteúdo e locador. Os únicos deltas de conteúdo foram as 450 transições para contexto do alvo. Foram conservados 1.651 quantitativos, 310 incompletos e 284 pendências fora da seleção. O rollback restaurou dados e as três sequências conferidas. A repetição inseriu zero leituras e zero ocorrências.
+
+| Indicador direto | Referência CCARM | Sucessora |
+|---|---:|---:|
+| Entradas físicas | 105.819 | 105.819 |
+| Quantitativos | 168.827 | 168.827 |
+| Qualitativos | 97 | 97 |
+| Pendentes | 91.661 | 91.211 |
+| Incompletos | 40.141 | 40.141 |
+| Segmentos pendentes ou incompletos | 57.935 | 57.529 |
+| Contextos do alvo | 59.923 | 60.373 |
+
+Os 877 contextos CCARM foram conferidos por identidade e conteúdo. Os nove locadores em duas entradas foram comparados à versão física CCARM, como previsto no mapa anterior. As 303 âncoras MIC, 223 leituras PepDB, 238 eventos históricos e 627 candidatos foram preservados. Nenhum evento candidato mudou de chave física ou foi aplicado. O clone foi encerrado após a leitura de reconciliação.
+
+## Reconciliação e próximo RED
+
+A leitura somente leitura cruzou diretamente, por entrada, ocorrência e locador, a composição sucessora e o inventário dos 9.642 locadores. Confirmou 1.327 contextos de coleção e **8.315 pendências com conteúdo preservado**.
+
+| Classe restante | Ocorrências |
+|---|---:|
+| Siglas e números com tipo em aberto | 5.518 |
+| Representações ambíguas | 2.497 |
+| Códigos alfanuméricos | 210 |
+| Outros metadados do alvo | 84 |
+| Locadores que cortam identificadores | 6 |
+
+Entre as 5.518 siglas, há 118 locadores com estrutura posicional composta `ATCC BAA`, 443 sufixos em alvos com designação infraespecífica, 20 em contexto celular reportado e 4.937 sufixos cujo tipo permanece indeterminado. O contexto taxonômico dos 443 alvos é útil como informação auxiliar, sem tipar automaticamente o sufixo. A triagem não isolou, nessa seleção e pelas guardas exercitadas, locadores que comprovassem isolado individual rotulado, preparação, referência, condição ou sobreposição com medida legítima. Siglas parecidas continuam sob revisão. Nenhum dos seis cortes de token ou dos 84 contextos NIH 3T3 se enquadra na prova composta priorizada. Os contextos celulares permanecem separados de cepas.
+
+O recorte potencial contém **118 locadores em 118 segmentos de 21 entradas dbAMP3**. No RAW autenticado de `dbAMP_34129`, `S. aureus ATCC BAA 41` ocupa `[89,110)`, o fragmento pendente `BAA 41` ocupa `[104,110)` e a medida `[112,130)`. O analisador estrutural preserva `ATCC BAA 41` como sufixo livre. Sua gramática de coleção exige um identificador sem espaço interno após o prefixo, por isso não fornece o componente de coleção. A rota contextual também requer igualdade integral do locador. Uma prova futura precisa demonstrar separadamente o componente completo, a posição do fragmento e a medida adjacente. O RED falhou com `UNKNOWN_ENDPOINT` e o controle da medida passou. Um caso reproduzido sustenta o defeito. Os 118 casos delimitam a população potencial, ainda sem teste de recuperação.
+
+## Reprodução e Caderno
+
+Na raiz do repositório
+
+```bash
+d=deliveries/amp-agro-oito-colecoes-20261208
+sha256sum -c &quot;$d/SHA256SUMS.txt&quot;
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. python3 &quot;$d/triagem.py&quot; &gt; &quot;$d/triagem.json&quot;
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. python3 -m pytest -q -p no:cacheprovider &quot;$d/teste_red_atcc_baa.py&quot;
+python3 &quot;$d/checkpoint.py&quot;
+node &quot;$d/validar-importacao.mjs&quot;
+```
+
+O comando dirigido do pytest termina com a falha esperada até a correção. Os comandos de reprodução PostgreSQL, em um clone dedicado no estado inicial apropriado, são `bash &quot;$d/operar.sh&quot; simular`, `bash &quot;$d/operar.sh&quot; persistir` e `bash &quot;$d/reconciliar.sh&quot;`. A operação usa o SQL pelo diretório correto, exige o recibo de rollback e confere a repetição. A consulta de reconciliação inicia em modo somente leitura.
+
+AUD-20261208-01 e os checkpoints anteriores permanecem intactos. AUD-20261208-02 foi acrescentado ao JSON integral e ao incremento local com o texto de AUD-20261208-01 preservado como prefixo da mesma anotação. O importador de referência confirmou que o incremento combinado pode ocupar `benchmark` se o campo estiver vazio. Se estiver ocupado, preserva seu conteúdo e importa zero entradas. Nesse caso, o texto novo permanece no JSON integral e pode ser acrescentado manualmente, sem sobrescrever a anotação presente. O site permaneceu sem publicação.
+</pre></details>
+<details><summary>deliveries/amp-agro-atcc-baa-pg-20261209/RECIBO.md</summary><pre># AUD-20261208-04 — ATCC BAA no clone e triagem dos 443
+
+Clone `/var/tmp/amp-agro-intervalos-clone-20261204` (porta 55496, banco `amp_agro_intervalos_teste`). Banco principal não tocado.
+
+- Hashes dos insumos e SHA256SUMS: OK. Simulação (ROLLBACK) executada duas vezes (Codex 11:49 e nova execução); diferença só no `backend_pid`.
+- Dados e sequências idênticos antes/depois da simulação; persistência: COMMIT, `integrada_atcc_baa_20261208|1|21|321`; sequência `dataset_version` +1 (esperado).
+- Repetição: `0|0`, ROLLBACK, estado idêntico ao persistido.
+- Reconciliação PG dos 9.642 locadores: 118 `atcc-baa-cand-20261208` contextuais, todos com prova; integridade dos demais campos igual ao predecessor.
+- Perfil sucessor: 168.827 quantitativos, 91.093 pendentes, 40.141 incompletos, 97 qualitativos, 60.491 contextos. Eventos 627/303/223/238 e 1.327 coleções preservados.
+- 443 infraespecíficos: ver `../amp-agro-infraespecificos-red-20261209/` (teste RED, 4 falhas esperadas + 1 controle).
+
+Reprodução: `bash persistir-atcc-baa.sh` (idempotente apenas até o COMMIT; não repetir).
+Limitações: suíte geral não executada; sem commit; clone não é o banco principal.
+</pre></details>
+<details><summary>deliveries/amp-agro-infraespecificos-pg-20261209/RECIBO.md</summary><pre># AUD-20261208-06 — persistência dos sufixos infraespecíficos no clone
+
+Clone dedicado iniciado por `operar.sh`, usado só para este incremento e encerrado (`clone-encerramento.log`). Banco principal intacto; PostgreSQL 18 não tocado.
+
+- Insumos e SHA256SUMS: OK. Simulação ROLLBACK: dados e sequências idênticos antes/depois (`cmp`).
+- Persistência: COMMIT, `integrada_infraespecificos_20261209|1|315|5829`; `dataset_version` seq +1. Repetição `0|0`, ROLLBACK, estado idêntico ao persistido.
+- Perfil direto: 168.827 quantitativos, **90.650 pendentes**, 40.141 incompletos, 97 qualitativos, **60.934 contextos** (expectativa atendida, não forçada). Delta = 443 pendente→contextual `nao_determinado`; quantitativos/incompletos nos painéis iguais (2.849/715) e 880 pendências externas preservadas.
+- Preservados: 627 eventos, 303 âncoras, 223 PepDB, 238 históricos, 6 documentais, 1.445 coleções (877+450+118).
+- Observação: a sequência `dataset_version` estava em 113.971 ao iniciar (era 113.939 após o ATCC BAA); salto de 32 de causa NÃO confirmada (hipótese não verificada: recuperação após reinício do SO). Antes/depois da simulação coincidem. Antes/depois da simulação coincidem.
+
+## 4.937 sufixos indeterminados (`../amp-agro-sufixos-indeterminados-20261209/`)
+Reconciliação: 4.937/4.937 pendentes (UNKNOWN_ENDPOINT 4.686; +UNKNOWN_UNIT 242; INVALID_NUMERIC_SYNTAX 3; AMBIGUOUS_RANGE 6), integridade íntegra, nenhum nos 443. Rota `context_suffix_structure` satisfeita por 4.844 (2.382 entradas; dbAMP3 4.467, DRAMP 377); 93 não satisfazem (88 fora da cauda, p.ex. `FDA 209P JC-1`, `(NCYC 1467)`; 5 alvo não atômico). Sem defeito único demonstrável → sem RED. Seleção: `selecao-validacao-offline.csv`. Limitações: triagem sobre literais (sem painel nem sobreposição com quantitativos); prefixos como USA/ESBL/SBS permanecem `nao_determinado`.
+
+## 8.699 quantitativos (documental)
+160.128 (Fase C, recibo `amp-agro-v2-postgresql-candidate`) → 168.814 (+8.686: CAMP 299, dbAMP3 4.396, DRAMP 3.991; recibo e `persistir.log` do incremento de metadados) → 168.818 (+4 pareamento) → 168.827 (+9 DRAMP parcial). Os demais incrementos, inclusive este, mantêm 168.827. Diferença entre contagens diretas; decomposição por origem vem dos recibos.
+
+## Correção documental (2026-12-09)
+A linha sobre a sequência `dataset_version` foi reescrita: de &quot;salto de 32 compatível com a recuperação de queda após reinício do SO&quot; para &quot;causa NÃO confirmada&quot;. Nenhum dado, log ou resultado mudou. SHA-256 do RECIBO antes da correção: `250f4a7aa39f7eed53bc21bdca78f8da07e0ca55bb49a59c6e0d7826954d5fbd` (manifesto original preservado em `SHA256SUMS.antes-correcao-20261209.txt`); o `SHA256SUMS.txt` foi regenerado após a correção.
+</pre></details>
+<details><summary>deliveries/amp-agro-sufixos-pg-20261209/RECIBO.md</summary><pre># AUD-20261208-08 — sufixos indeterminados persistidos no clone
+
+Clone dedicado (porta 55496, `transaction_read_only=on`), uma transação, encerrado ao final (`clone-encerramento.log`). Banco principal e PostgreSQL 18 intactos; sem eventos aplicados.
+
+- Hashes (41 entradas) e identidade: OK. Recursos (`recursos.log`): início 7.747 MB RAM / 15.927 MB disco; mínimo 7.309 MB / 15.532 MB; sem abortar.
+- Simulação: ROLLBACK, dados e sequências idênticos antes/depois. Persistência: COMMIT `integrada_sufixos_20261209|1|2282|43126`; `dataset_version` +1 (113.972→113.973). Repetição `0|0`, ROLLBACK, estado idêntico.
+- Perfil direto (esperado recalculado da seleção efetiva): 168.827 quantitativos; **86.058 pendentes** (90.650−4.592); 40.141 incompletos; 97 qualitativos; **65.526 contextos**; **52.890 segmentos** pendentes/incompletos (56.975−4.085). Os valores 86.048/65.536/52.880 do pedido anterior correspondiam à seleção de 4.602 e mudaram por 10 recusas adicionais (5 excesso estrutural, 5 eventos).
+- Preservados: 627 eventos, 303 âncoras, 223 PepDB, 238 históricos, 6 documentais, 1.888 coleções/contextos anteriores (877+450+118+443).
+- Sequência `dataset_version`: salto anterior de 32 (113.939→113.971) segue de causa não confirmada.
+</pre></details>
+<details><summary>deliveries/amp-agro-vinculos-pg-20261210/RECIBO.md</summary><pre># Persistência dos vínculos atômicos no clone (2026-12-10)
+Clone dedicado `/var/tmp/amp-agro-intervalos-clone-20261204` (porta 55496), encerrado. Sem banco principal, eventos ou commit.
+
+- Origem: 1.412 `AtomicAssayRecord` de `../amp-agro-vinculos-populacao-20261210/` (os 16 da amostra incluídos, contados uma vez).
+- Rota: persistência sucessora já usada (`carregar.sql` derivado de sufixos por `preparar.py`): versão `vinculos-cand-20261210`, composição `integrada_vinculos_20261210`, predecessora `integrada_sufixos_20261209`.
+- `=&lt;=` (41): incluídos pela regra e testes anteriores (`test_target_panel.py`, `test_dbamp3_strict_mic.py`, commit `bcf3a82`). 20 sem operador permanecem vazios.
+- Fluxo (`operar.sh`): simulação com ROLLBACK e estado idêntico antes/depois; COMMIT; repetição `0|0` e estado idêntico.
+- Guardas: 530 entradas, 7.409 ocorrências; exatamente 1.412 incompleto→quantitativo; demais colunas e ocorrências iguais; `atomico` idêntico ao aprovado; hash do bruto, ID nativo, sequência e locadores conferidos; sem sobreposição de medida; 1.412 distintos na visão `ensaio_atomico`; 627/303/223/238, 6 documentais e 6.480 contextos preservados.
+- Perfil: quantitativos 168.827→170.239; incompletos 40.141→38.729; segmentos 52.890→51.749; pendentes 86.058 e contextos 65.526 iguais. `dataset_version` +1 (113.974).
+- Testes (`testes-sql.log`, cluster descartável PG16, removido): 47 passaram, 0 pulados, **1 falhou**: `test_sucessor.py::test_p4_painel_parcial_e_multiplas_medidas` (sem SQL; rota `sucessor.reconstruir`, não usada nesta persistência). Causa não investigada; persistência feita porque guardas e testes SQL passaram.
+- Tentativa 1 (`tentativa-1-cancelada.log`): checagem de duplicação nova ficou lenta (&gt;9 min); cancelada por mim e revertida; reescrita sobre tabelas temporárias.
+- Lacunas: referência, versão e data da fonte ausentes; 273 nomes múltiplos. Candidato: sem curadoria, elegibilidade ou população treinável.
+- Caderno: `AMP-Agro_checkpoints_integral.json` (AUD-20261210-01, anteriores preservados).
+</pre></details>
+<details><summary>deliveries/amp-agro-vinculos-dramp-clone-20261210/RECIBO.md</summary><pre># Representações DRAMP persistidas no clone (2026-12-10)
+Clone dedicado (PG16, porta 55496), `amp_agro_intervalos_teste`, **encerrado**. Sem banco principal, eventos, parsing, extração ou commit. ADR 0004.
+
+Composição: `integrada_dramp_repr_20261210`, versão `dramp-repr-cand-20261210` (sucessora de `integrada_vinculos_20261210`).
+
+## Execução (`operar.sh`)
+1. Primeira tentativa **abortou antes de carregar**: a guarda textual acusou diferença em `modelagem.mic_agricola` após aplicar+reverter (`reversao-1a-tentativa.log`). A diferença era só de parênteses (clone restaurado por dump). A guarda passou a comparar as duas definições após a mesma reanálise pelo PostgreSQL.
+2. Aplicar+reverter, simulação com ROLLBACK, persistência e repetição aprovadas.
+
+## Resultado
+- 886 entradas, 15.883 ocorrências na versão sucessora, 4.448 vínculos, 889 grupos candidatos, 0 independentes confirmados.
+- Perfil TOTAL: quantitativos 170.239 → 174.687; ensaios contáveis 170.239; pendentes 86.058 → 81.610; segmentos pendentes 51.749 → 51.737; incompletos 38.729.
+- Predecessora: perfil igual ao persistido; 687.497 ocorrências e `ensaio_atomico` de 18 versões com digest igual.
+- Proveniência: 4.448 registros atômicos iguais aos preparados e ligados a hash do bruto, id nativo, sequência e locadores.
+- Proteção: nenhuma representação pendente em `ensaio_atomico`; inserção curatorial recusada.
+- 627/303/223/238, 6 documentais e 6.480 protegidos preservados.
+- Repetição: 0 inserções, estado idêntico.
+- Desempenho (soma das instruções cronometradas): simulação 58,5 s, persistência 60,1 s, repetição 53,9 s; maior instrução 19,3 s.
+
+## Limites
+- `mic_agricola` e `vw_trainable_records_v2` têm 0 linhas no clone: a não treinabilidade foi conferida por contagem inalterada e pelo bloqueio curatorial, sem caso positivo real.
+- Consultas ad hoc por `estado=&#x27;quantitativo&#x27;` somam representações; usar `ensaios_contaveis` ou `ensaio_atomico`. Elegibilidade em Python não lê estas tabelas.
+- Reverter o esquema exige voltar também à composição predecessora.
+</pre></details>
+<details><summary>deliveries/amp-agro-alvos-clone-20261210/RECIBO.md</summary><pre># Correções de alvo e novos vínculos no clone (2026-12-10)
+Clone dedicado (PG16, 55496), **encerrado**. Sem banco principal, eventos ou commit. ADR 0004.
+
+Composição: `integrada_alvos_20261210`, versão `alvos-cand-20261210` (sucessora de `integrada_dramp_repr_20261210`).
+
+- `derivar.py`: validadores existentes com os 32 alvos autenticados; **16 aprovados** (dbAMP3 2, DRAMP 14), 16 retidos por outras guardas; os 618 saíram idênticos. Condição experimental permanece no segmento do locador, não no alvo.
+- `preparar.py` → `mudancas.csv`: 634 novos (dbAMP3 607, DRAMP 27), 9 alvos corrigidos, CR17 → `incompleto/IDENTIDADE_QUIMICA_NAO_DESAMBIGUADA`.
+- `operar.sh`: simulação revertida, persistência, repetição (0 inserções) aprovadas.
+
+| TOTAL | antes | depois |
+|---|---:|---:|
+| Quantitativos | 174.687 | 175.320 |
+| Contáveis | 170.239 | 170.845 |
+| Representações vinculadas | 4.448 | 4.475 |
+| Grupos candidatos | 889 | 897 |
+| Incompletos | 38.729 | 38.123 |
+| Pendentes | 81.610 | 81.583 |
+
+Guardas: composições anteriores com digest igual (703.380 ocorrências); 155 entradas/1.698 ocorrências, diferentes só nas colunas aprovadas; proveniência de 643 registros; sem sobreposição; eventos, curadoria e treino inalterados; vinculadas fora de `ensaio_atomico` e recusadas na curadoria.
+
+## Limites e pendências
+- `mic_agricola`/treináveis têm 0 linhas no clone: proteção de treino sem caso positivo.
+- dbAMP3 novos: sem referência; versão e data `not_available`.
+- **Mesma célula do CR17:** `A. baumannii` CR86 e Ab11 (MIC 173) também estão no bloco dos análogos 6 (L)/7 (D) e seguem quantitativos (só CR17 foi aprovado).
+</pre></details>
+<details><summary>deliveries/amp-agro-restantes-clone-20261210/RECIBO.md</summary><pre># Persistência final e encerramento dos 21.875 locadores (2026-12-10)
+Clone dedicado (PG16, 55496), **encerrado**. Sem banco principal, eventos ou commit. ADR 0004.
+
+Composição: `integrada_restantes_20261210`, versão `restantes-cand-20261210` (sucessora de `integrada_alvos_20261210`).
+`preparar.py` → `mudancas.csv`: 539 DRAMP, 17 compostos incompletos, CR86 e Ab11 incompletos. `operar.sh`: simulação, persistência e repetição (0 inserções) aprovadas.
+
+| TOTAL | antes | depois |
+|---|---:|---:|
+| Quantitativos | 175.320 | 175.857 |
+| Contáveis | 170.845 | 170.843 |
+| Representações vinculadas | 4.475 | 5.014 |
+| Grupos candidatos | 897 | 999 |
+| Incompletos | 38.123 | 38.137 |
+| Pendentes | 81.583 | 81.032 |
+
+Guardas: composições anteriores iguais (705.078 ocorrências); 533 entradas/8.160 ocorrências, diferentes só nas colunas aprovadas (`ordem_emissao` reatribuída nas novas); proveniência de 556 registros; eventos, curadoria e treino inalterados (treináveis: 0 linhas, sem caso positivo).
+
+## Disposição final dos 21.875
+| Fonte | Disposição | Ocorrências |
+|---|---|---:|
+| dbAMP3 | quantitativo, contável | 2.016 |
+| dbAMP3 | incompleto, sem vínculo atômico | 7.832 |
+| dbAMP3 | incompleto, alvo composto | 5 |
+| dbAMP3 | incompleto, identidade química | 3 |
+| DRAMP | quantitativo, equivalência pendente (não contável) | 5.014 |
+| DRAMP | quantitativo, contável | 12 |
+| DRAMP | pendente, sem vínculo atômico | 6.981 |
+| DRAMP | incompleto, alvo composto | 12 |
+| **Total** | | **21.875** |
+
+O processamento da população está encerrado; as pendências abaixo permanecem para revisão.
+
+## Pendências
+- 24 DRAMP com alvo suspeito; 5 compostos sem referência; 16 dos 32 candidatos de alvo e demais retidos.
+- Recusas por guarda (±, intervalo, percentual, unidade/valor discordante, `=&gt;`): nos recibos de cada lote.
+- Equivalência entre representações (999 grupos).
+- Registros do análogo 10 na entrada do CR17; 13 descrições de ensaio viral herdadas.
+- `test_p4_painel_parcial_e_multiplas_medidas` segue reprovado, não investigado.
+</pre></details>
+<details><summary>deliveries/amp-agro-consolidacao-reconstrucao-20261210/RECIBO.md</summary><pre># Consolidação da reconstrução das sete fontes (2026-12-10)
+
+Comando único no executor existente (`recorte.py --sete-fontes`), ensaiado em 392 entradas estratificadas, em PostgreSQL descartável. Reconstrução integral **não** executada; clone só lido; banco principal intocado; sem commit.
+
+```bash
+export PYTHONPATH=.
+psql -h $SOCKET -d postgres -c &quot;CREATE DATABASE amp_agro_reconstrucao&quot;
+python deliveries/amp-agro-v2-postgresql-candidate/recorte.py --sete-fontes \
+  --socket $SOCKET --banco amp_agro_reconstrucao \
+  [--entradas ids.txt]                      # ensaio; sem isto, população completa
+  [--pares pares.csv --saida DIR]           # reemite só pares listados (clean_id,ocorrencia_id)
+```
+
+## Demonstrado
+- 7 fontes carregadas; determinismo (dois bancos) e retomada idempotente (`test_reconstrucao.py`, 171 s); com `--pares`, repetição não altera nada.
+- Camadas-base (população, locadores, qualitativos; CAMP, DBAASP, PepDB, Peplab, PlantPepDB): idênticas à composição aprovada.
+- Quantitativos aprovados no recorte: 1.993; idênticos 1.506; só formato (`valor` com unidade, convenção da base) 176; alvo corrigido por humano 15; não emitidos 296 (por camada em `paridade.json`). Nenhuma medida divergente.
+- 392 entradas: 137 idênticas em todas as ocorrências (a maioria das demais difere por contexto não replicado).
+- Pares: 248 aprovados → 185 já quantitativos na carga base, 63 emitidos pela sucessora, 22 vínculos ADR 0004.
+
+## Disposição dos 11 divergentes
+Todos estavam `incompleto` na composição aprovada (alvos compostos; registros CR17/CR86/Ab11/Ab113). Disposição: **manter retidos**; a reconstrução ainda não reaplica essa decisão. Lista: `disposicao-extras.csv`.
+
+## Testes
+Suíte integral única: 2.470 aprovados, 7 falhas, 9 erros; nenhuma regressão nova demonstrada (`resultados/classificacao.md`). Executar com `TMPDIR=/var/tmp` (AGENTS.md §2).
+
+## Não pronto para reconstrução integral
+1. 11 quantitativos emitidos que a revisão humana havia retido (alvos compostos, CR86/Ab11/CR17): a carga **não** preserva essas pendências.
+2. Decisões humanas não reaplicadas: correções de alvo, retenções, 627 eventos de curadoria, contextos de metadados.
+3. Camadas não integradas: `dramp_interval_assignment_v1` (código só em `tmp/amp-agro-dramp-incremental-20261205`, com decisões por entrada), intervalos CAMP/PlantPepDB e dbAMP3 (`intervalos_eq`, aplicado só a seleção), representações DRAMP do ADR 0004, DRAMP parcial.
+4. Executor, SQL e consolidação fora do Git; dependem de `data/raw` e `data/clean` locais.
+5. Tempo e memória da população completa não medidos.
+
+Portão para a futura execução integral: comparar com `paridade.py` e não aceitar `extra_retido_por_decisao_humana &gt; 0`.
+
+## Reteste P3 (fechado)
+`test_p3_slice5/6/7` (3 casos): 3 aprovados em 1.462 s, temporários em `/var/tmp` (`resultados/p3-reteste.txt`).
+
+## Snapshot técnico
+`~/Downloads/AMP-Agro_snapshot_tecnico_20261210.zip`, 3.832.654 bytes, SHA256 `a7839be6a6c236b796176e8e775a326b6e5ffc3f297a35191771dd8d8870c9b1`, gerado por `snapshot.py`. Sem commit.
+</pre></details>
+<details><summary>deliveries/amp-agro-consolidacao-reconstrucao-20261210/resultados/classificacao.md</summary><pre># Classificação da suíte integral (2.470 aprovados, 19 pulados, 7 falhas, 9 erros)
+
+| Casos | Causa | Natureza |
+|---|---|---|
+| 3 P3 (slices 5, 6, 7) | cota do `/tmp` (tmpfs); reteste com temporários em `/var/tmp`: **3 aprovados** (`p3-reteste.txt`) | ambiental |
+| 7 erros `test_build_homology_assignment` | versões de ferramentas fora da política oficial | ambiental |
+| 2 erros `test_aplicar_principal` | replay histórico `/tmp/amp-readjud-pg-replay-20261203` ausente | ambiental |
+| 2 `test_sequence_feature_physchem`, 1 `test_build_class_samples_artifact` | falham igual em exportação limpa do HEAD | preexistente |
+| 1 `test_build_dramp_d4_3a2c_scope_audit` | já listada em `ci-34-testes.txt` (05/12) | preexistente |
+
+Nenhuma regressão nova atribuível a esta implementação.
+</pre></details>
+<details><summary>deliveries/amp-agro-lacunas-20261210/RECIBO.md</summary><pre># Lacunas de integração da reconstrução (2026-12-10)
+
+Integradas ao `recorte.py` (`--decisoes`). Ensaio em 392 entradas, PostgreSQL descartável; clone só lido; banco principal, artefatos oficiais e Git intocados.
+
+```bash
+export PYTHONPATH=.
+psql -h $SOCKET -d postgres -c &quot;CREATE DATABASE amp_agro_reconstrucao&quot;
+python deliveries/amp-agro-v2-postgresql-candidate/recorte.py --sete-fontes \
+  --socket $SOCKET --banco amp_agro_reconstrucao --decisoes deliveries/amp-agro-lacunas-20261210/decisoes \
+  [--entradas deliveries/amp-agro-consolidacao-reconstrucao-20261210/entradas.txt]
+# composição resultante: esquema `aprovada`
+```
+
+## Como cada lacuna é atendida
+1. Intervalos: dbAMP3 **re-derivado** por regra (`intervalos_eq` só nas entradas aprovadas). CAMP e DRAMP: **reaplicados** (código aprovado só em `tmp/`).
+2. Representações DRAMP e vínculos ADR 0004: **reaplicados**, equivalência `pendente`.
+3. Decisões: `decisoes.sql` grava sucessora com as ocorrências aprovadas por `clean_id`, conferindo hash da linha física e proveniência; quantitativo fora da lista aprovada fica `pendente/RETIDO_SEM_APROVACAO`. Origem: `exportar_decisoes.sql` sobre `integrada_restantes_20261210` (15.753 entradas; 175.857 IDs quantitativos).
+
+## Paridade no recorte
+- Carga-base (`paridade-base.json`): 1.546 de 1.993 quantitativos idênticos por regra; 270 não emitidos, 176 só formato, 1 alvo; 11 sem aprovação.
+- Após decisões (`paridade-aprovada.json`): 392/392 entradas e 1.993/1.993 idênticos; 0 extras. **É paridade por reaplicação, não prova de re-derivação.**
+- Dois bancos com mesmo conteúdo; repetição sem alteração; 118 vínculos (99 grupos).
+- Testes: `tests/sql/test_decisoes.py` (RED→GREEN), caso de 392 entradas em `test_reconstrucao.py`, e testes SQL/candidato afetados aprovados. Suíte geral não repetida.
+
+## Impedimentos residuais
+- População completa não executada; tempo/memória não medidos; portão de retenção só exercitado em teste sintético (0 retidas no recorte).
+- Manifesto (48 MB) é local, não versionado, derivado do clone.
+- Intervalos CAMP/DRAMP, representações DRAMP e pares dependem de reaplicação.
+- Eventos de curadoria (627), TaxID e MIC agrícola não reaplicados.
+- Código fora do Git; depende de `data/raw` e `data/clean`.
+
+## Consolidação do manifesto, proteção e preparo da integral
+- `decisoes/manifesto.json` (`manifesto.py`) separa regras computacionais (código), 16 camadas de **artefatos derivados aprovados** (autoridade: recibo + hash) e **decisões humanas** (9 correções de alvo, CR17, 17 compostos, 2 análogos, ADR 0004). Extração do clone não é tratada como decisão curatorial. O executor aborta se um hash divergir.
+- Proteção: 311 entradas (303 âncoras MIC, 223 leituras PepDB) em `protegidas.jsonl`; `decisoes.sql` aborta se estado ou conteúdo mudar. Lacuna encontrada e corrigida em TDD: a retenção alterava só o estado e passava.
+- 627 candidatos não aplicados; a transação não escreve em `curation_event`. Os 238 históricos ficam no banco de origem, **não** migrados para a reconstrução.
+- Portão: 11 casos reais, sem a decisão das entradas, 11 retidos (`test_reconstrucao.py`). 22 testes afetados aprovados.
+
+## Execução integral (não realizada)
+```bash
+PYTHON=python bash deliveries/amp-agro-v2-postgresql-candidate/executar_integral.sh preflight
+PYTHON=python bash deliveries/amp-agro-v2-postgresql-candidate/executar_integral.sh executar
+```
+Cluster próprio em `/var/tmp`, `recursos.log` a cada 30 s, interrupção abaixo de 3 GiB livres. Preflight exige 12 GiB de disco e 3.000 MiB de memória. Hoje **reprova por memória** (2,3–2,4 GiB, aplicativos abertos). Ensaio do `executar` com 392 entradas (limiar reduzido por `AMP_AGRO_MEMORIA_MINIMA_MIB=1500`): status 0, 1 min 53 s, 421 MiB no cliente, 12 protegidas.
+
+## Versionamento (`VERSIONAR.txt`)
+Fora da lista e sem destino definido: `decisoes/entradas.jsonl.gz` e `quantitativos.txt.gz` (48 MB). Três autoridades estão em `tmp/`, ignoradas pelo Git (exigem mudança de local ou `git add -f`).
+</pre></details>
+<details><summary>docs/adr/0004-reconstrucao-por-representacao-fisica-dramp.md</summary><pre># ADR 0004 — Reconstruir observações por representação física, com equivalência pendente
+
+- Status: aprovado; restrito ao DRAMP. Persistido em 2026-12-10 somente no clone dedicado (`integrada_dramp_repr_20261210`, recibo `deliveries/amp-agro-vinculos-dramp-clone-20261210/`). Não aplicado ao banco principal.
+- Origem: AUD-20261206-06 (`deliveries/amp-agro-dramp-parcial-pg-20261206/RECIBO.md`).
+
+## Contexto
+Exportações DRAMP repetem o mesmo par sob o mesmo ID nativo. A guarda de repetição retinha todas as cópias. A equivalência experimental entre elas não está demonstrada.
+
+## Decisão
+- Reconstruir um registro por representação física. Repetição entre exportações, isoladamente, não retém. As demais guardas permanecem.
+- Preservar originais, IDs físicos, spans e proveniência.
+- Ligar os membros por vínculo externo por locador (`vinculo_id`) sob o grupo `OVERLAPPING_REPRESENTATION` por `DRAMP_ID`.
+- `equivalencia=pendente`, `independencia=nao_demonstrada`, sem célula de autoridade nem representante escolhido.
+- Registros vinculados não contam como ensaios independentes e não são elegíveis automaticamente.
+- A coincidência textual (ID, segmento, alvo, endpoint, operador, valor, unidade, referência) agrupa; não prova equivalência biológica.
+
+## Implementação
+Separação `representacao_atomica` × `ensaio_atomico` aprovada em 2026-12-10, condicionada a conservação integral e reversibilidade após resolução.
+`deliveries/amp-agro-v2-postgresql-candidate/`: `vinculo_observacao.sql`, `vinculo_observacao_reverter.sql`, `perfil_vinculos.sql`. Testes: `tests/sql/test_vinculo_observacao.py`.
+- `evidencia.vinculo_observacao`: um vínculo por locador `(entrada_id, ocorrencia_id)`, só DRAMP, imutável. Vale na versão de origem e nas posteriores; versões anteriores não são afetadas.
+- `evidencia.vinculo_resolucao`: revisões acrescidas, com autoridade e justificativa. `pendente` (padrão): nenhuma representação conta. `equivalentes`: conta só o representante indicado pela decisão. `independentes`: contam todas. Nova revisão `pendente` desfaz o efeito sem apagar histórico.
+- `evidencia.representacao_situacao` é a fonte única usada por `ensaio_atomico`, `representacao_atomica`, `contagem_vinculos`, perfil e curadoria.
+- Curadoria: bloqueada se pendente; equivalentes exigem o mesmo `assay_id`. `modelagem.mic_agricola` suspende a elegibilidade (preservando a decisão) se o vínculo voltar a pendente ou os equivalentes divergirem.
+- Perfil: `quantitativos` inalterado em significado (inclui representações); novos `ensaios_contaveis`, `representacoes_vinculadas`, `grupos_candidatos` (pendentes, distintos). `ensaios_contaveis` não afirma independência demonstrada dos registros não vinculados.
+
+## Limites
+Consultas ad hoc que contem `estado=&#x27;quantitativo&#x27;` em `ocorrencia` ainda somam representações: usar `ensaios_contaveis` ou `ensaio_atomico`. Nenhuma resolução real foi registrada; resolver exige célula primária e revisão humana. Elegibilidade em Python não lê estas tabelas. Reverter o esquema remove a proteção: voltar também a composição à predecessora.
+
+## Consequências
+A decisão sobre representante ou equivalência fica adiada e rastreável. Resolver um vínculo exige prova documental (célula primária) e revisão humana.
+</pre></details>
+<details><summary>deliveries/amp-agro-vinculos-atomicos-20261209/RECIBO.md</summary><pre># Vínculos atômicos — extração e validação dirigida (2026-12-09)
+Clone dedicado (somente leitura, `BEGIN READ ONLY`, ROLLBACK), referência `integrada_sufixos_20261209` (105.819 entradas; identidade em `identidade.log`); encerrado (`clone-encerramento.log`). Sem persistência, sem banco principal, sem eventos.
+
+- Locadores: 7.843 reconciliados por `ocorrencia_id` na versão vigente (`locadores-vigentes.jsonl.gz`): todos `incompleto/SEM_VINCULO_ATOMICO`, 2.455 entradas. Versões de origem: identificadores 3.968, dbamp3-populacao 2.161, sufixos 1.272, demais 442.
+- Entradas protegidas pelos 627 eventos (311 entradas, `carga-eventos.csv`): 0 das 2.455 afetadas.
+- 24 painéis RAW completos (estratificados por causa×estrutura, semente 20261209; `amostra24.json`, `paineis24.jsonl.gz`): 69 locadores.
+  - 35 têm par único no segmento cobrindo a medida, com valor e unidade iguais ao locador e sem quantitativo sobreposto.
+  - 34 divergem: fragmento de erro (`24.8 ± 2.0 nM` → `2.0 nM`) ou percentual de inibição com dose (`99.5±0.5 % ... at 54 nmol`); não são ensaio independente.
+  - Em 23 dos 35 que conferem há outra ocorrência no mesmo segmento (em geral fragmento numérico do nome do alvo, como `01` de NHRI-01 e `1` de HIV-1; 7 já contextuais, 2 com UNKNOWN_ENDPOINT); nos outros 12 só a medida está pendente; o par é por segmento, não por linha física (painéis têm vários ensaios).
+- Causa: `contextual_target_occurrence` só projeta identificador a contexto e devolve inalterada qualquer ocorrência com unidade/valor; não existe rota que emita quantitativo a partir do par de `parse_target_panel`. Implementação existente insuficiente.
+- RED: `deliveries/amp-agro-vinculos-atomicos-red-20261209/` (4 falhas esperadas: função `quantitative_pair_occurrence` inexistente; 2 positivos reais, 2 controles). Nada corrigido.
+- Recursos: mem mínima 7.053 MB, disco livre 15.760 MB, extração 3 s.
+- Limitação: amostra de 24 entradas dbAMP3; extrapolação para 7.843 não demonstrada. Contagem 23/35 acima vem da inspeção por script dos 40 casos (ver `validacao24.json`).
+
+## Correção e implementação (2026-12-10)
+- Correção: a resposta anterior citou 40 pares e 29 fragmentos por erro meu; o valor correto, já em `validacao24.json`, é **35 pares candidatos e 34 fragmentos/divergentes** (69 locadores).
+- Implementado `quantitative_pair_occurrence` (rota candidata, opt-in; não é chamada por nenhum fluxo padrão) em `src/curation/parsing/target_metadata_candidate.py`. Recusa: segmento sem exatamente um par resolvido, alvo não atômico, valor composto/±, endpoint `inhibition_percentage`, valor ou unidade discordantes, endpoint já presente e discordante, sobreposição com quantitativo (`quantitative_measures`), registro atômico existente.
+- Preserva id, spans, valor e unidade reportados; operador do locador conservado, operador do painel em `detalhes_expressao.par_atomico_candidato`; alvo vem de `parse_target_panel`; sem taxonomia, escopo ou atividade.
+- Testes: 11 em `deliveries/amp-agro-vinculos-atomicos-red-20261209/` (RED→GREEN, mais controles de comportamento padrão, sobreposição, unidade, múltiplos pares, endpoint, registro) e 80 passam com os de `target_metadata_candidate`; ruff limpo.
+- Aplicação offline aos 24 painéis (`aplicar24.py`, `aplicar24.json`): 24 emitidos; 11 pares preservados (`X% Inhibition=valor`, endpoint percentual); 34 fragmentos preservados; 301 outros registros conservados e 0 alterados. Identidade (id, spans, valor, unidade) conferida nos 24.
+- Lacuna: em 8 dos 24 o painel lê `=&gt;` como `&gt;=` e o locador como `&gt;`; ambos ficam registrados, sem decisão. Requer revisão curatorial antes de qualquer persistência.
+- Não executado: PostgreSQL, ampliação aos 7.843, persistência, eventos, commit.
+
+## Concordância estrita e revalidação (2026-12-10) — substitui os 24 emitidos acima
+- Decisão do usuário: `=&gt;` não é normalizado; casos divergentes ficam incompletos com o literal e as duas leituras (`detalhes_expressao.divergencia_operador`). Vale para qualquer `=&gt;`, inclusive `MIC=&gt;` que o painel dbAMP3 reescreve para `&gt;`.
+- Rota: exige operador concordante (painel ≠ `=` requer o mesmo no locador; `=` só com `=` literal, senão vazio), valor, unidade e locadores (`medida` = expressão, terminando a medida do painel em valor+unidade).
+- RED `teste-red-operador.log` (11 falhas) → GREEN `teste-green-operador.log` (49 passed, com os de `target_metadata_candidate`).
+- 24 painéis (`revalidar24.py`, `revalidar24.json`): 69 locadores; **16 projeções quantitativas**, **0 ensaios atômicos emitidos**, 53 pendentes (`pendencias24.json`, motivos não exclusivos; sem exclusão biológica); 8 por `=&gt;`; 301 outros registros intactos; 0 sobreposição entre candidatos.
+- `AtomicAssayRecord`: os 16 constroem o esquema, sem rótulo de atividade, mas sem `parser_name/version`, `source_version/download_date`, identidade do peptídeo e referência (a rota não os fornece). Não são ensaios atômicos prontos para staging.
+- Defeito separado, não corrigido: `DEFEITO-nmol.md`.
+- Não executado: PostgreSQL, ampliação, persistência, suíte geral, commit.
+
+## Emissão pela rota existente (2026-12-10) — vigente
+- Autorizado reutilizar a rota do candidato PostgreSQL (DEC-6): `fontes.ocorrencia_atomica` + `atomic_assay_from_source_row`; `emitir24.py` apenas liga os dados. Sem alteração em `src/`, importador, parser ou contrato. Sem executar SQL.
+- **16 `AtomicAssayRecord` emitidos** em 12 entradas (`paineis24-emitidos.jsonl.gz`, `emitir24.json`): 9 MIC, 5 IC50, 2 EC50; 10 `=`, 6 `&gt;`. 354 demais ocorrências inalteradas, incluindo as 53 pendências.
+- Conferido: hash do bruto, hash e linha do registro na proveniência canônica; estado, alvo, endpoint, operador, valor e unidade iguais à projeção; locadores preservados.
+- Lacunas, sem preenchimento: referência ausente 16/16 (exportação dbAMP3 sem esse campo); `source_version` e data `not_available` 16/16; modificação, método e cepa estruturada vazios. `peptide_name_reported` é o literal `Name`; 7/16 listam vários nomes (`&amp;&amp;`), identidade não desambiguada. Sequência presente 16/16.
+- `MIC=&gt;n` segue candidato; nenhum dos 16 o utiliza.
+- Candidato offline: não persistido nem importado; checagens SQL não exercidas.
+</pre></details>
+<details><summary>deliveries/amp-agro-vinculos-multi-20261210/RECIBO.md</summary><pre># Vínculos atômicos `atomic_pairs` multi-ensaio: 1.921 DRAMP + 1.518 dbAMP3 (2026-12-10)
+Offline. Extração somente leitura de `integrada_dramp_repr_20261210` (`extrair-pg.sh`), clone **encerrado**. Sem persistência, eventos, alteração de `src/` ou commit.
+
+- Seleção: `selecionar.py` → `selecao.json` (triagem de 09/12).
+- DRAMP: `validar_dramp.py` (`DRAMPParser(dramp_partial_pairs=True)`) emitiu **0/1.921** (a composição já vem desse parser). `validar_dramp_par.py`: guarda `quantitative_pair_occurrence`, antes usada só no dbAMP3, no recorte alvo..medida.
+- dbAMP3: `validar_dbamp3.py`, mesma guarda no recorte.
+- Retenção `alvo.py`: alvo não atômico ou fragmento (lista explícita para os fragmentos vistos); nada é reescrito.
+
+| Fonte | Emitidos | Recusados | Entradas com emissão |
+|---|---:|---:|---:|
+| DRAMP | 13 | 1.908 | 8 |
+| dbAMP3 | 605 | 913 | 134 |
+
+- DRAMP: os 13 coincidem entre exportações → vínculo ADR 0004 pendente, 4 grupos candidatos, 0 independentes confirmados.
+- Recusas: `dramp-par-resumo.json`, `dbamp3-resumo.json` e `*-recusas.jsonl.gz`.
+- Payloads: `dramp-par-aprovados.jsonl.gz`, `dbamp3-aprovados.jsonl.gz`; hashes em `SHA256SUMS.txt`. Repetição determinística.
+
+## Limites e pendências
+- Candidatos, não ensaios persistidos. dbAMP3: 605 sem referência, 579 com nome múltiplo; versão e data da fonte `not_available`.
+- Filtro de alvo é conservador e por padrão textual; não garante atomicidade dos aceitos. Exige revisão humana.
+- **Pendência nova:** o mesmo filtro marca 23 dos 1.412 alvos já persistidos no clone (`integrada_vinculos_20261210`, herdados). Não alterados.
+
+## Comparação com `target_panel` (revisão)
+`alvo.py` **não foi aprovado como autoridade de atomicidade**; só delimita o universo comparado. `comparar_alvos.py` → `alvos-comparacao.jsonl` (códigos e contexto de cada caso).
+`target_name_issue_codes` não acusa nenhum dos 101 casos: não há incompatibilidade demonstrada pelo validador existente.
+
+Leitura diagnóstica dos literais (não é decisão curatorial nem regra):
+
+| Classe | 78 retidos | 23 persistidos |
+|---|---:|---:|
+| Alvo composto (inclui `ATCC 25,922,351,50`, 5) | 22 | 0 |
+| Fragmentação (resto de cepa; descrição sem o vírus) | 14 | 8 (`-NDM-1` 6, `plysS` 2) |
+| Resíduo de formatação (`:`, `，`, `\` inicial) | 32 | 2 |
+| Falso positivo estrutural do filtro | 10 | 13 (vírus:inibição de ensaio) |
+
+Falso positivo estrutural não decide se a descrição de ensaio é alvo biológico adequado (inclui `Syncytkia` e `viral coreprotein P24`).
+Os 23 permanecem inalterados no clone; os 618 candidatos e payloads não mudaram; os 78 não foram reemitidos. Sem PostgreSQL ou commit.
+</pre></details>
+<details><summary>deliveries/amp-agro-alvos-correcao-20261210/RECIBO.md</summary><pre># Correções candidatas de alvo (2026-12-10)
+Offline, sobre `alvos-comparacao.jsonl` e painéis já extraídos. **Nada aplicado**; sem PostgreSQL ou commit. 618 candidatos e payloads inalterados.
+
+`preparar.py` → `correcoes-candidatas.jsonl` (antes/depois, spans, literal, hashes; reversão conferida por hash; determinístico).
+
+## 23 persistidos (10 tratados; 13 descrições de ensaio viral inalteradas)
+- `-NDM-1` (6) → `Escherichia coli BL21 (DE3)-NDM-1`; `plysS` (2) → `Escherichia coli BL21(DE3) plysS`. Causa observada: o alvo emitido começa depois de `(DE3)`.
+- `\ Klebsiella…` (1) → `Klebsiella pneumoniae ATCC700603`.
+- `: A. baumannii strain CR17` (1): a célula atribui a medida aos análogos 6 (L) e 7 (D); proposta `incompleto`; alvo não reescrito.
+
+## 78 retidos (nenhum promovido)
+- Resíduo `:`: 31 candidatos via `parse_target_structure`, com a condição experimental (`[No NaCl]` etc.) em `contexto_preservado`; `，` (1) sem normalização existente → incompleto.
+- Fragmento: 1 `plysS` com candidato; 13 não resolvidos preservados.
+- 22 compostos preservados. 10 falsos positivos estruturais seguem retidos: sem promoção (descrição de ensaio, `Syncytkia`, `viral coreprotein P24`).
+
+## Limites
+Leitura textual de locadores; sem taxonomia. O separador de início (`&amp;&amp;`, `##`, `;`, `), `) foi usado só nesta preparação. Aplicar exige aprovação e revisão humana; outros registros das mesmas células não foram avaliados.
+</pre></details>
+<details><summary>deliveries/amp-agro-vinculos-restantes-20261210/RECIBO.md</summary><pre># Restantes dos 21.875, 22 compostos e CR86/Ab11 (2026-12-10)
+Offline; extração somente leitura de `integrada_alvos_20261210`, clone **encerrado**. Sem persistência, `src/` ou commit.
+
+`selecionar.py` → `rodar.py` (validadores existentes, cópias parametrizadas) → `consolidar.py`. `alvo.py` não retém: só marca `revisao_alvo`.
+
+## 3.365 restantes (DRAMP 2.870, dbAMP3 495)
+- **563 candidatos DRAMP** (parser 512 + rota do par 51), todos com vínculo ADR 0004 pendente: 106 grupos, 0 independentes.
+- dbAMP3: **0** (437 sem par único, 53 intervalos, 5 percentuais).
+- 2.802 sem emissão; causas em `*-recusas.jsonl.gz` / `*resumo.json` (rota do parser e rota do par).
+- **24 marcados `revisao_alvo`** (HIV transfer 13; `E. coli standard and drug-resistant strains` 6; `Botrytis cinerea, HIV-1 reverse transcriptase` 5): passam nos validadores, mas parecem não atômicos. Não incorporar sem decisão.
+
+## 22 compostos
+17 → `candidatos-compostos.jsonl.gz`, `incompleto/ALVO_COMPOSTO_SEM_ASSOCIACAO_INDIVIDUAL`, literal preservado, sem separar associações. 5 sem registro (referência a revisar).
+Não localizei decisão anterior específica sobre eles; apliquei a leitura conservadora do AGENTS.md.
+
+## CR86 e Ab11
+Mesmo bloco `6 (L form) and 7 (D form)` do CR17, MIC 173: `candidatos-analogos.jsonl` propõe `incompleto/IDENTIDADE_QUIMICA_NAO_DESAMBIGUADA` (antes/depois e hashes). Os registros do bloco do análogo 10 não foram avaliados, embora a entrada tenha uma única sequência para três análogos.
+
+Candidatos novos e compostos são reversíveis por não terem sido aplicados; aplicar exige sucessora e guardas.
+</pre></details>
+<details><summary>deliveries/amp-agro-vinculos-atomicos-20261209/DEFEITO-nmol.md</summary><pre># Defeito registrado, NÃO corrigido (2026-12-10): `nmol` lido como `nm`
+- Literal: `Yeast: Candida albicans (99.5±0.5 % inhibition at 54 nmol).` (dbAMP3, entrada 1208).
+- Observado em `parse_target_panel(..., dbamp3_targets=True)`: `endpoint_value_raw=&quot;54 nm&quot;`, `endpoint_unit_raw=&quot;nm&quot;`, `endpoint_type=&quot;inhibition_percentage&quot;`.
+- Esperado: não truncar `nmol` (quantidade de substância) em `nm`; 54 nmol é dose, 99.5±0.5 % é a resposta.
+- Causa provável (não demonstrada por teste): `UNIT_TOKEN_PATTERN` casa o prefixo `nm` sem fronteira à direita.
+- Alcance na população: não medido. Na rota candidata o caso é recusado (permanece pendente).
+</pre></details>
+</section><p class="muted">Consolidação documental DOC-20261210-01, com acréscimo DOC-20261211-01. A autoridade de cada resultado e decisão está no artefato associado. Este capítulo integra o mesmo Caderno de Auditoria e pode ser lido em navegador comum, inclusive sem conexão.</p></main></body></html>
